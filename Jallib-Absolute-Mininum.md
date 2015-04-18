@@ -1,3 +1,13 @@
+# everyone should know...
 
- <h1><a name="The_Absolute_Minimum_Every_Jallib_User_Absolutely_Must_Know"></a>The Absolute Minimum Every Jallib User Absolutely Must Know<a href="#The_Absolute_Minimum_Every_Jallib_User_Absolutely_Must_Know" class="section_anchor"></a></h1><h2><a name="About_PIC"></a>About PIC<a href="#About_PIC" class="section_anchor"></a></h2><ul><li>In a PIC, <strong>analog IO are enabled by default</strong>. If you want to use digital IO, you have to explicitly enable them, using <tt>enable_digital_io()</tt> procedure. No one will do it for you... </li></ul><ul><li><strong>pins are inputs by default</strong>. If you want them to be output, you need to configure them. Ex: <tt>pin_A0_direction = output</tt>. </li></ul><h2><a name="About_the_source_repository"></a>About the source repository<a href="#About_the_source_repository" class="section_anchor"></a></h2><ul><li>If you want to <strong>save files locally from the source tree</strong>, view the file, press show details. At the bottom of the details is a link: "show raw file" right-click on this and "save as.." to the directory of your choice. </li></ul>
- 
+# The Absolute Minimum Every Jallib User Absolutely Must Know
+
+## About PIC
+
+ - In a PIC, **analog IO are enabled by default**. If you want to use digital IO, you have to explicitly enable them, using `enable_digital_io()` procedure. No one will do it for you...
+
+ - **pins are inputs by default**. If you want them to be output, you need to configure them. Ex: `pin_A0_direction = output`.
+
+## About the source repository
+
+ - If you want to **save files locally from the source tree**, view the file, press show details. At the bottom of the details is a link: "show raw file" right-click on this and "save as.." to the directory of your choice.

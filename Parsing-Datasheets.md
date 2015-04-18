@@ -1,3 +1,72 @@
+# parsing datasheets and combining jallib information to fill pinmap.py
 
- <p><strong>Say you want to parse datasheet for a new PIC, 18F87J93.</strong> </p><ul><li>Need to create/update python lib from Datasheets.wiki </li></ul><pre class="prettyprint"><span class="pln">cd tools<br>python dsref2py</span><span class="pun">.</span><span class="pln">py</span></pre><ul><li>use device files to create a new file only containing pins (starting with "R", eg. "RA0") </li></ul><pre class="prettyprint"><span class="pln">cat include</span><span class="pun">/</span><span class="pln">device</span><span class="pun">/</span><span class="lit">18f87j93.jal</span><span class="pln"> </span><span class="pun">|</span><span class="pln"> grep </span><span class="kwd">var</span><span class="pun">.</span><span class="kwd">volatile</span><span class="pun">.</span><span class="pln">bit</span><span class="pun">.*</span><span class="pln">pin_</span><span class="pun">.*</span><span class="pln">at </span><span class="pun">|</span><span class="pln"> sed </span><span class="str">"s#.*pin_\([A-Z0-9]*\).*#R\1#"</span><span class="pln"> </span><span class="pun">|</span><span class="pln"> sort </span><span class="pun">-</span><span class="pln">u </span><span class="pun">&gt;</span><span class="pln"> </span><span class="lit">18f87j93.jal</span><span class="pun">.</span><span class="pln">pins</span></pre><ul><li>download PDF (Datasheet.wiki page says it's 39948A.pdf, and convert it to text. If you don't have the datasheet, you'll get an error. In that case, remove the .pins file. </li></ul><pre class="prettyprint"><span class="kwd">export</span><span class="pln"> ds</span><span class="pun">=</span><span class="lit">39948A</span><span class="pln"><br>wget ww1</span><span class="pun">.</span><span class="pln">microchip</span><span class="pun">.</span><span class="pln">com</span><span class="pun">/</span><span class="pln">downloads</span><span class="pun">/</span><span class="pln">en</span><span class="pun">/</span><span class="typ">DeviceDoc</span><span class="pun">/</span><span class="pln">$ds</span><span class="pun">.</span><span class="pln">pdf<br>pdftotext $ds</span><span class="pun">.</span><span class="pln">pdf</span></pre><ul><li>run magical script. You may need to adjust some file/directory location </li></ul><p>Note: before running this step, you may want to reprocude previous steps in order to parse/analyze several datasheets at a time </p><pre class="prettyprint"><span class="pln">python parse_ds_pins</span><span class="pun">.</span><span class="pln">py </span><span class="lit">2</span><span class="pun">&gt;&amp;</span><span class="lit">1</span><span class="pln"> </span><span class="pun">[</span><span class="pln"> tee </span><span class="kwd">out</span></pre><ul><li>cross your fingers it doesn't crash. Check "out" file for errors (like missing datasheets, for instance) </li></ul><ul><li>observe the generated  pinmap_tmp.py. Are you happy ? Then merge it to master pinmap.py </li></ul><pre class="prettyprint"><span class="pln">cd tools<br>ipython<br>python</span><span class="pun">&gt;</span><span class="pln"> run pinmap<br>python</span><span class="pun">&gt;</span><span class="pln"> run pinmap_tmp<br>python</span><span class="pun">&gt;</span><span class="pln"> pinmap</span><span class="pun">.</span><span class="pln">update</span><span class="pun">(</span><span class="pln">pinmap_tmp</span><span class="pun">)</span><span class="pln"><br>python</span><span class="pun">&gt;</span><span class="pln"> </span><span class="kwd">import</span><span class="pln"> pprint<br>python</span><span class="pun">&gt;</span><span class="pln"> fout </span><span class="pun">=</span><span class="pln"> file</span><span class="pun">(</span><span class="str">"pinmap.py"</span><span class="pun">,</span><span class="str">"w"</span><span class="pun">)</span><span class="pln"><br>python</span><span class="pun">&gt;</span><span class="pln"> fout</span><span class="pun">.</span><span class="pln">write</span><span class="pun">(</span><span class="str">"pinmap = \\\n"</span><span class="pun">)</span><span class="pln"><br>python</span><span class="pun">&gt;</span><span class="pln"> </span><span class="kwd">print</span><span class="pln"> </span><span class="pun">&gt;&gt;</span><span class="pln"> fout</span><span class="pun">,</span><span class="pln"> pprint</span><span class="pun">.</span><span class="pln">pformat</span><span class="pun">(</span><span class="pln">pinmap</span><span class="pun">)</span><span class="pln"><br>python</span><span class="pun">&gt;</span><span class="pln"> fout</span><span class="pun">.</span><span class="pln">close</span><span class="pun">()</span><span class="pln"><br>python</span><span class="pun">&gt;</span><span class="pln"> </span><span class="kwd">exit</span></pre><ul><li>have a beer (or two) </li></ul><ul><li>(or three) </li></ul><ul><li>don't forget to generate other dependent files ! This script will also generate JSON format files. </li></ul><pre class="prettyprint"><span class="pln">cd tools<br>python extract_pininfos</span><span class="pun">.</span><span class="pln">py<br>make adclib<br></span><span class="pun">...</span></pre><p><strong>ADC specific</strong> : if the new added PIC has PCFG bits <strong>and</strong> if these PCFG bits declare combination (eg. PCFG = 3 means 6 analog pins on RA1, ... and 3 digital pins on RC4, ...), then <tt>tools/adc/adc_pcfg.py</tt> should be filled by hand as well... </p>
- 
+
+
+**Say you want to parse datasheet for a new PIC, 18F87J93.**
+
+
+
+ - Need to create/update python lib from Datasheets.wiki
+
+```
+cd tools
+python dsref2py.py
+```
+
+ - use device files to create a new file only containing pins (starting with "R", eg. "RA0")
+
+```
+cat include/device/18f87j93.jal | grep var.volatile.bit.*pin_.*at | sed "s#.**pin_\([A-Z0-9]**\).*#R\1#" | sort -u > 18f87j93.jal.pins
+```
+
+ - download PDF (Datasheet.wiki page says it's 39948A.pdf, and convert it to text. If you don't have the datasheet, you'll get an error. In that case, remove the .pins file.
+
+```
+export ds=39948A
+wget ww1.microchip.com/downloads/en/DeviceDoc/$ds.pdf
+pdftotext $ds.pdf
+```
+
+ - run magical script. You may need to adjust some file/directory location
+
+Note: before running this step, you may want to reprocude previous steps in order to parse/analyze several datasheets at a time
+
+```
+python parse_ds_pins.py 2>&1 [ tee out
+```
+
+
+ - cross your fingers it doesn't crash. Check "out" file for errors (like missing datasheets, for instance)
+
+ - observe the generated  pinmap_tmp.py. Are you happy ? Then merge it to master pinmap.py
+
+```
+cd tools
+ipython
+python> run pinmap
+python> run pinmap_tmp
+python> pinmap.update(pinmap_tmp)
+python> import pprint
+python> fout = file("pinmap.py","w")
+python> fout.write("pinmap = \\\n")
+python> print >> fout, pprint.pformat(pinmap)
+python> fout.close()
+python> exit
+```
+
+
+ - have a beer (or two)
+
+ - (or three)
+
+ - don't forget to generate other dependent files ! This script will also generate JSON format files.
+
+```
+cd tools
+python extract_pininfos.py
+make adclib
+...
+```
+
+
+**ADC specific** : if the new added PIC has PCFG bits **and** if these PCFG bits declare combination (eg. PCFG = 3 means 6 analog pins on RA1, ... and 3 digital pins on RC4, ...), then {{{tools/adc/adc_pcfg.py}}} should be filled by hand as well...

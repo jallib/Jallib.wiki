@@ -204,8 +204,8 @@
 <tr><td>16LF1519    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001452D.pdf">40001452D</a></td><td>2013/08</td><td>PIC16(L)F1516/1517/1518/1519 Data Sheet</td></tr>
 <tr><td>16LF1526    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41458C.pdf">41458C</a></td><td>2013/01</td><td>PIC16(L)F1526/1527 64-Pin Flash MCUs with nanoWatt XLP Technology Data Sheet</td></tr>
 <tr><td>16LF1527    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41458C.pdf">41458C</a></td><td>2013/01</td><td>PIC16(L)F1526/1527 64-Pin Flash MCUs with nanoWatt XLP Technology Data Sheet</td></tr>
-<tr><td>16LF1554    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001761C.pdf">40001761C</a></td><td>2015/04</td><td>PIC16LF1554/1559 20-Pin Flash, 8-Bit MCU with XLP Technology</td></tr>
-<tr><td>16LF1559    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001761C.pdf">40001761C</a></td><td>2015/04</td><td>PIC16LF1554/1559 20-Pin Flash, 8-Bit MCU with XLP Technology</td></tr>
+<tr><td>16LF1554    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001761B.pdf">40001761B</a></td><td>2015/01</td><td>PIC16LF1554/1559 20-Pin Flash, 8-Bit MCU with XLP Technology</td></tr>
+<tr><td>16LF1559    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001761B.pdf">40001761B</a></td><td>2015/01</td><td>PIC16LF1554/1559 20-Pin Flash, 8-Bit MCU with XLP Technology</td></tr>
 <tr><td>16LF1574    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001782A.pdf">40001782A</a></td><td>2015/02</td><td>PIC16(L)F1574/5/8/9 14/20-Pin MCUs with High Precision 16-Bit PWMs Data Sheet</td></tr>
 <tr><td>16LF1575    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001782A.pdf">40001782A</a></td><td>2015/02</td><td>PIC16(L)F1574/5/8/9 14/20-Pin MCUs with High Precision 16-Bit PWMs Data Sheet</td></tr>
 <tr><td>16LF1578    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001782A.pdf">40001782A</a></td><td>2015/02</td><td>PIC16(L)F1574/5/8/9 14/20-Pin MCUs with High Precision 16-Bit PWMs Data Sheet</td></tr>

@@ -1,3 +1,288 @@
+# structure and relation between different libraries
 
- <hr><h1><a name="Library_structure"></a>Library structure<a href="#Library_structure" class="section_anchor"></a></h1><p>This document tries to help you with the use and extension of our include files. </p><hr><h2><a name="The_overall_picture"></a>The overall picture<a href="#The_overall_picture" class="section_anchor"></a></h2><pre class="prettyprint"><span class="pln">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">┌─────────────┐</span><span class="pln"> &nbsp; </span><span class="pun">┌─────────────┐</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; device &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; common &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp;specific &nbsp; </span><span class="pun">├───┤</span><span class="pln"> &nbsp; include &nbsp; </span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; include &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│&lt;</span><span class="pln">pictype</span><span class="pun">&gt;.</span><span class="pln">jal</span><span class="pun">│</span><span class="pln"> &nbsp; </span><span class="pun">│</span><span class="pln"> chipdef</span><span class="pun">.</span><span class="pln">jal </span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">└──────┬──────┘</span><span class="pln"> &nbsp; </span><span class="pun">└─────────────┘</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">┌───────────────┼───────────────┬─────────────</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp;</span><span class="pun">┌─────┴────┐</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">┌─────┴────┐</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">┌─────┴────┐</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">┌───</span><span class="pln"><br>&nbsp; &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> </span><span class="kwd">function</span><span class="pln"> </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> </span><span class="kwd">function</span><span class="pln"> </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> </span><span class="kwd">function</span><span class="pln"> </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> include &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> include &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> include &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> etc<br>&nbsp; &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> </span><span class="str">'delay'</span><span class="pln"> &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp;</span><span class="str">'adc'</span><span class="pln"> &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"> &nbsp;</span><span class="str">'lcd'</span><span class="pln"> &nbsp; </span><span class="pun">│</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">│</span><span class="pln"><br>&nbsp; &nbsp; &nbsp;</span><span class="pun">└──────────┘</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">└──────────┘</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">└──────────┘</span><span class="pln"> &nbsp; &nbsp;</span><span class="pun">└───</span></pre><p>This schematic shows the organization of the <strong>JalLib</strong> files.  A program should first indicate for which target chip it is meant by including the appropriate device include file (which includes itself:<tt>chipdef.jal</tt>). Depending on the functionality of the program it may also include one or more function include files.  </p><hr><h2><a name="Device_File"></a>Device File<a href="#Device_File" class="section_anchor"></a></h2><p>There is a device include file for every <i>supported</i> PICmicro. </p><p>File name format: <strong></strong></p><pre><strong><span class="error">&lt;pictype&gt;</span></strong></pre><strong>.jal</strong>, more specifically <strong>xxfyyyy.jal</strong> in which <ul><li><strong>xx</strong> can be <strong>10</strong>, <strong>12</strong>, <strong>16</strong>, or <strong>18</strong> </li><li><strong>f</strong> can be <strong>f</strong>, <strong>hv</strong>, or <strong>lf</strong>  </li><li><strong>yyyy</strong> is a combination of digits and letters   </li></ul><p></p><p>The device specific include files contain information for the compiler, like: </p><ul><li>cpu type (12-, 14- or 16-bits core) </li><li>program size specification </li><li>data (EEPROM) location and size specification </li><li>config and ID memory specification </li><li>general purpose register (GPR, RAM) location, range and sharing </li><li>special function register (SFR) address and mirror addresses, alias names and bit names </li><li>procedures and functions for shadowing of I/O ports for the baseline and midrange </li><li>forced use of LATx registers for the 18F series </li><li>configuration bit declarations </li></ul><p></p><p>Device include files do not initialize any register or configuration bit (fuse). This falls under the responsibility of the user program. Other user program responsibilities: </p><ul><li>Specification of oscillator speed, e.g. <tt>pragma clockspeed 4_000_000</tt> </li><li>Enabling digital I/O when the chip has analog features and the port(s) are by default in analog mode. For this purpose each device include file contains a special function: <tt>enable_digital_io()</tt>, which contains the instructions for the specific PICmicro. </li></ul><p></p><h3><a name="Naming_conventions_for_Ports_and_Port_pins"></a>Naming conventions for Ports and Port pins<a href="#Naming_conventions_for_Ports_and_Port_pins" class="section_anchor"></a></h3><p>For all registers of the chip a variable is declared and where appropriate also for the individual bits or groups of bits.   For all ports and port pins a device independent alias is defined and a similar direction, as the following examples show: </p><p>For <strong>PORTA</strong> and <strong>TRISA</strong>: </p><pre class="prettyprint"><span class="pln">&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> </span><span class="kwd">byte</span><span class="pln"> PORTA &nbsp;at </span><span class="str">&lt;addr&gt;</span><span class="pln"><br>&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> bit &nbsp;PIN_A0 at PORTA </span><span class="pun">:</span><span class="pln"> </span><span class="lit">0</span><span class="pln"><br>&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> </span><span class="kwd">byte</span><span class="pln"> TRISA &nbsp;at </span><span class="str">&lt;addr&gt;</span><span class="pln"><br>&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> </span><span class="kwd">byte</span><span class="pln"> PORT_A_DIRECTION at TRISA <br>&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> bit &nbsp;PIN_A0_DIRECTION at TRISA </span><span class="pun">:</span><span class="pln"> </span><span class="lit">0</span><span class="pln"><br><br>etc</span><span class="pun">.</span><span class="pln"> </span><span class="kwd">for</span><span class="pln"> all other existing pins </span><span class="kwd">and</span><span class="pln"> other ports</span><span class="pun">.</span></pre><p>Smaller chips with <strong>GPIO</strong> and <strong>TRISIO</strong> registers have: </p><pre class="prettyprint"><span class="pln">&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> </span><span class="kwd">byte</span><span class="pln"> GPIO &nbsp; at </span><span class="str">&lt;addr&gt;</span><span class="pln"><br>&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> </span><span class="kwd">byte</span><span class="pln"> PORTA &nbsp;at GPIO &nbsp;<br><br></span><span class="kwd">and</span><span class="pln"> all the other declarations </span><span class="kwd">as</span><span class="pln"> </span><span class="kwd">for</span><span class="pln"> PORTA above</span><span class="pun">,</span><span class="pln"> so it can be used </span><span class="kwd">as</span><span class="pln"> PORTA</span><span class="pun">.</span></pre><p>Also declared are several pseudo variables:   </p><pre class="prettyprint"><span class="pln">&nbsp; </span><span class="kwd">var</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="kwd">byte</span><span class="pln"> PORT_A_LOW &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">--</span><span class="pln"> low order nibble<br>&nbsp; </span><span class="kwd">var</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="kwd">byte</span><span class="pln"> PORT_A_HIGH &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> high order nibble<br>&nbsp; </span><span class="kwd">var</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="kwd">byte</span><span class="pln"> PORT_A_LOW_DIRECTION<br>&nbsp; </span><span class="kwd">var</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="kwd">byte</span><span class="pln"> PORT_A_HIGH DIRECTION</span></pre><p>   The names of subfields of registers have the register as prefix. For example the 'carry'-bit 'C' of the STATUS register is defined as: </p><pre class="prettyprint"><span class="pln">&nbsp; </span><span class="kwd">var</span><span class="pln"> </span><span class="kwd">volatile</span><span class="pln"> bit &nbsp; STATUS_C </span></pre><p>Apart from these also a number of other names are declared in lower case and starting with an underscore character. These names are for use by the compiler.  </p><h3><a name="About_Port_Shadowing"></a>About Port Shadowing<a href="#About_Port_Shadowing" class="section_anchor"></a></h3><p>Port shadowing is a technique to prevent the Read-Modify-Write problem with I/O ports of baseline and midrange PICmicros. This is a problem related to its hardware design and may occur when a read of a port is immediately followed by writing to that port. With shadowing a RAM location is used as replacement for the port. Reading is done from the port directly. Writing is done to the shadow register and then its contents flushed to the real port.  With these device include files shadowing is automatic, as long as you use the following names: </p><pre class="prettyprint"><span class="pln">&nbsp; </span><span class="typ">PORTx</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> all bits of port x<br>&nbsp; PORT_x_LOW &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> low order nibble of port x </span><span class="pun">(</span><span class="pln">bits </span><span class="lit">3.</span><span class="pun">.</span><span class="lit">0</span><span class="pun">)</span><span class="pln"><br>&nbsp; PORT_x_HIGH &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> high order nibble of port x </span><span class="pun">(</span><span class="pln">bits </span><span class="lit">7.</span><span class="pun">.</span><span class="lit">4</span><span class="pun">)</span><span class="pln"><br>&nbsp; PIN_xy &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> single bit </span><span class="str">'y'</span><span class="pln"> of port </span><span class="str">'x'</span></pre><p>(in which 'x' is a port-letter and 'y' a bit- or pin-number). </p><p>If you want to use other names for pins or nibbles or the whole port you can specify an alias. For example when you have a red LED connected to pin 0 of PortA, you could specify: </p><pre class="prettyprint"><span class="pln">&nbsp; &nbsp;</span><span class="kwd">var</span><span class="pln"> bit LED_red </span><span class="kwd">is</span><span class="pln"> pin_A0</span></pre><p>and use <tt>LED_red = on</tt> or <tt>LED_red = off</tt> in your program. You should avoid direct pin and I/O port manipulation, because it will be overruled by the automatic shadowing mechanism. For example do not specify: </p><pre class="prettyprint"><span class="pln">&nbsp; </span><span class="kwd">var</span><span class="pln"> bit LED_red at portA </span><span class="pun">:</span><span class="pln"> </span><span class="lit">0</span></pre><p>With this specification a <tt>LED-red = on</tt> will have the desired result, but it will not update the shadow register. Any next operation which uses the shadowing mechanism will override the previous direct control operation. </p><p>The shadowing is also bypassed when you initialize the alias with the  declaration. So declaring and initializing an alias as follows: </p><pre class="prettyprint"><span class="pln">&nbsp; &nbsp;</span><span class="kwd">var</span><span class="pln"> bit LED_red </span><span class="kwd">is</span><span class="pln"> pin_A0 </span><span class="pun">=</span><span class="pln"> off</span></pre><p>is bad practice! </p><h3><a name="Naming_convention_for_configuration_bitmasks_(fuses)"></a>Naming convention for configuration bitmasks (fuses)<a href="#Naming_convention_for_configuration_bitmasks_(fuses)" class="section_anchor"></a></h3><p>The configuration bits or groups of bits is such a large variety that it is not easy to have a naming convention which covers it all. The following design rules are used: </p><ul><li>For all implemented config bits a option name and tags are defined, but: </li><ul><li>duplicate option names may be generated </li><li>duplicate tags may be defined for a single option </li><li>some of the tags may not be acceptable for the compiler </li></ul><li>When the compiler stalls over a fuse-def line a manual correction should be applied. </li><li>For the most popular config bits a 'standard' option name is defined, along  with a 'standard' tag, see the list below. </li></ul><p></p><p>Only for the oscillator specification the MPLAB information files contain more than 140 different indications!! Because of the synonyms this number could be normalized to a smaller number. The first part is the oscillator type, the optional second part indicates secondary functions. For example it may indicate if the OSC2 pin is CLKOUT or I/O, or if PLL is active for the 18F series. Other names may appear when the script could not decipher the description in the MPLab device file. </p><p>Fuse_Def OSC  (oscillator) </p><pre class="prettyprint"><span class="pln">&nbsp; &nbsp; &nbsp; LP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">Low</span><span class="pln"> </span><span class="typ">Power</span><span class="pln"> crystal on OSC1</span><span class="pun">,</span><span class="pln">OSC2<br>&nbsp; &nbsp; &nbsp; XT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">Crystal</span><span class="pln"> </span><span class="kwd">or</span><span class="pln"> </span><span class="typ">Resonator</span><span class="pln"> on OSC1</span><span class="pun">,</span><span class="pln">OSC2<br>&nbsp; &nbsp; &nbsp; HS &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">High</span><span class="pln"> </span><span class="typ">Speed</span><span class="pln"> </span><span class="typ">Crystal</span><span class="pln"> </span><span class="kwd">or</span><span class="pln"> </span><span class="typ">Resonator</span><span class="pln"> on OSC1</span><span class="pun">,</span><span class="pln">OSC2<br>&nbsp; &nbsp; &nbsp; HS_PLL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="kwd">as</span><span class="pln"> HS </span><span class="pun">+</span><span class="pln"> PLL<br>&nbsp; &nbsp; &nbsp; HS_USB &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="kwd">as</span><span class="pln"> HS </span><span class="pun">+</span><span class="pln"> USB<br>&nbsp; &nbsp; &nbsp; EC_CLKOUT &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">External</span><span class="pln"> </span><span class="typ">Clock</span><span class="pln"> </span><span class="pun">(</span><span class="pln">TTL</span><span class="pun">)</span><span class="pln"> signal on OSC1</span><span class="pun">,</span><span class="pln"> OSC2 </span><span class="kwd">is</span><span class="pln"> </span><span class="typ">ClockOut</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; EC_NOCLKOUT &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">External</span><span class="pln"> </span><span class="typ">Clock</span><span class="pln"> </span><span class="pun">(</span><span class="pln">TTL</span><span class="pun">)</span><span class="pln"> signal on OSC1</span><span class="pun">,</span><span class="pln"> OSC2 </span><span class="kwd">is</span><span class="pln"> I</span><span class="pun">/</span><span class="pln">O<br>&nbsp; &nbsp; &nbsp; EC_PLL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="kwd">as</span><span class="pln"> EC </span><span class="pun">+</span><span class="pln"> PLL active<br>&nbsp; &nbsp; &nbsp; EC_USB &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="kwd">as</span><span class="pln"> EC </span><span class="pun">+</span><span class="pln"> USB<br>&nbsp; &nbsp; &nbsp; RC_CLKOUT &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> RC oscillator on OSC1</span><span class="pun">,</span><span class="pln"> OSC2 </span><span class="kwd">is</span><span class="pln"> </span><span class="typ">ClockOut</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; RC_NOCLKOUT &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> RC oscillator on OSC1</span><span class="pun">,</span><span class="pln"> OSC2 </span><span class="kwd">is</span><span class="pln"> I</span><span class="pun">/</span><span class="pln">O<br>&nbsp; &nbsp; &nbsp; EXTOSC_CLKOUT &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">External</span><span class="pln"> oscillator on OSC1</span><span class="pun">,</span><span class="pln"> </span><span class="typ">ClockOut</span><span class="pln"> on OSC2<br>&nbsp; &nbsp; &nbsp; EXTOSC_NOCLKOUT </span><span class="pun">-</span><span class="pln"> </span><span class="typ">External</span><span class="pln"> oscillator on OSC1</span><span class="pun">,</span><span class="pln"> OSC2 </span><span class="kwd">is</span><span class="pln"> I</span><span class="pun">/</span><span class="pln">O<br>&nbsp; &nbsp; &nbsp; INTOSC_CLKOUT &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">Internal</span><span class="pln"> oscillator</span><span class="pun">,</span><span class="pln"> OSC1 </span><span class="kwd">is</span><span class="pln"> I</span><span class="pun">/</span><span class="pln">O</span><span class="pun">,</span><span class="pln"> </span><span class="typ">ClockOut</span><span class="pln"> on OSC2<br>&nbsp; &nbsp; &nbsp; INTOSC_NOCLKOUT </span><span class="pun">-</span><span class="pln"> </span><span class="typ">Internal</span><span class="pln"> oscillator</span><span class="pun">,</span><span class="pln"> OSC1 </span><span class="kwd">and</span><span class="pln"> OSC2 are I</span><span class="pun">/</span><span class="pln">O<br>&nbsp; &nbsp; &nbsp; </span><span class="pun">(</span><span class="pln">some other keywords may be used</span><span class="pun">)</span></pre><pre class="prettyprint"><span class="typ">Fuse_Def</span><span class="pln"> WDT &nbsp;</span><span class="pun">(</span><span class="pln">watchdog</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; ENABLED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">Watchdog</span><span class="pln"> enabled<br>&nbsp; &nbsp; &nbsp; DISABLED &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">Watchdog</span><span class="pln"> disabled<br><br></span><span class="typ">Fuse_Def</span><span class="pln"> WDTPS &nbsp;</span><span class="pun">(</span><span class="typ">Watchdog</span><span class="pln"> postscaler</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; P32768 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> &nbsp;</span><span class="lit">1</span><span class="pln"> </span><span class="pun">:</span><span class="pln"> </span><span class="lit">32</span><span class="pun">,</span><span class="lit">768</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; P16384 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> &nbsp;</span><span class="lit">1</span><span class="pln"> </span><span class="pun">:</span><span class="pln"> </span><span class="lit">16</span><span class="pun">,</span><span class="lit">384</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; P</span><span class="pun">...</span><span class="pln"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> &nbsp;</span><span class="lit">1</span><span class="pln"> </span><span class="pun">:</span><span class="pln"> </span><span class="pun">...</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; P2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> &nbsp;</span><span class="lit">1</span><span class="pln"> </span><span class="pun">:</span><span class="pln"> </span><span class="lit">2</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; P1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> &nbsp;</span><span class="lit">1</span><span class="pln"> </span><span class="pun">:</span><span class="pln"> </span><span class="lit">1</span><span class="pln"><br><br></span><span class="typ">Fuse_Def</span><span class="pln"> MCLR &nbsp;</span><span class="pun">(</span><span class="pln">reset</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; EXTERNAL &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="str">/MCLR pin enabled<br>&nbsp; &nbsp; &nbsp; INTERNAL &nbsp; &nbsp; &nbsp; &nbsp; - /</span><span class="pln">MCLR pin </span><span class="kwd">is</span><span class="pln"> digital I</span><span class="pun">/</span><span class="pln">O<br><br></span><span class="typ">Fuse_Def</span><span class="pln"> PWRTE &nbsp;</span><span class="pun">(</span><span class="pln">power reset timeout</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; ENABLED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">Power</span><span class="pln"> up timer enabled<br>&nbsp; &nbsp; &nbsp; DISABLED &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">Power</span><span class="pln"> </span><span class="typ">Up</span><span class="pln"> timer disabled<br><br></span><span class="typ">Fuse_Def</span><span class="pln"> BROWNOUT &nbsp;</span><span class="pun">(</span><span class="typ">Brown</span><span class="pln"> </span><span class="typ">Out</span><span class="pln"> detect</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; ENABLED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> BOD enabled</span><span class="pun">,</span><span class="pln"> SBOREN disabled<br>&nbsp; &nbsp; &nbsp; RUNONLY &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> BOD enabled </span><span class="kwd">in</span><span class="pln"> run</span><span class="pun">,</span><span class="pln"> disabled </span><span class="kwd">in</span><span class="pln"> sleep<br>&nbsp; &nbsp; &nbsp; CONTROL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> SBOREN controls BOR </span><span class="kwd">function</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; DISABLED &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> BOD </span><span class="kwd">and</span><span class="pln"> SBOREN disabled<br><br></span><span class="typ">Fuse_Def</span><span class="pln"> VOLTAGE &nbsp;</span><span class="pun">(</span><span class="typ">Brownout</span><span class="pln"> voltage</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; V20 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="lit">2.0</span><span class="pln"> </span><span class="typ">Volt</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; V27 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="lit">2.7</span><span class="pln"> </span><span class="typ">Volt</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; V42 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="lit">4.0</span><span class="pln"> </span><span class="typ">Volt</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; V45 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="lit">4.5</span><span class="pln"> </span><span class="typ">Volt</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; </span><span class="pun">...</span><span class="pln"> &nbsp;etc </span><span class="pun">(</span><span class="pln">whatever voltages are applicable</span><span class="pun">)</span><span class="pln"><br><br></span><span class="typ">Fuse_Def</span><span class="pln"> LVP &nbsp;</span><span class="pun">(</span><span class="typ">Low</span><span class="pln"> </span><span class="typ">Voltage</span><span class="pln"> </span><span class="typ">Programming</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; ENABLED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> LVP on</span><span class="pun">,</span><span class="pln"> enabled<br>&nbsp; &nbsp; &nbsp; DISABLED &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> LVP off</span><span class="pun">,</span><span class="pln"> disabled<br><br></span><span class="typ">Fuse_Def</span><span class="pln"> CP &nbsp;</span><span class="pun">(</span><span class="typ">Code</span><span class="pln"> </span><span class="typ">Protection</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; ENABLED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">Code</span><span class="pln"> protection on</span><span class="pun">,</span><span class="pln"> enabled<br>&nbsp; &nbsp; &nbsp; DISABLED &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">Code</span><span class="pln"> </span><span class="typ">Protection</span><span class="pln"> off</span><span class="pun">,</span><span class="pln"> disabled<br><br></span><span class="typ">Fuse_Def</span><span class="pln"> CPD &nbsp;</span><span class="pun">(</span><span class="pln">EEPROM </span><span class="typ">Data</span><span class="pln"> </span><span class="typ">Protection</span><span class="pun">)</span><span class="pln"><br>&nbsp; &nbsp; &nbsp; ENABLED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="pun">-</span><span class="pln"> </span><span class="typ">Data</span><span class="pln"> </span><span class="typ">Protection</span><span class="pln"> on</span><span class="pun">,</span><span class="pln"> enabled<br>&nbsp; &nbsp; &nbsp; DISABLED &nbsp; &nbsp; &nbsp; &nbsp; </span><span class="pun">-</span><span class="pln"> </span><span class="typ">Data</span><span class="pln"> </span><span class="typ">Protection</span><span class="pln"> off</span><span class="pun">,</span><span class="pln"> disabled</span></pre><p>Notes:  </p><ul><li>In addition to the 'standard' fuse_defs above there may be others, depending  on the features of the specific PICmicro. Please read the include file to see which fuse-defs are available for your target PICmicro. </li><li>The terms <strong>Enabled</strong> and <strong>Disabled</strong> may need to be specified where usually <strong>On</strong> and <strong>Off</strong> are used. </li></ul><p></p><p>The symbolic specification with <tt>pragma target</tt> is preferred, since it is more portable. But in stead you may specify the fuse-word(s) or -byte(s) explicitly with bit patterns. For example for the PIC16F690 the following group of statements: </p><pre class="prettyprint"><span class="pln">&nbsp; pragma target OSC &nbsp; &nbsp; &nbsp; HS<br>&nbsp; pragma target WDT &nbsp; &nbsp; &nbsp; </span><span class="typ">Disabled</span><span class="pln"><br>&nbsp; pragma target PWRTE &nbsp; &nbsp; </span><span class="typ">Enabled</span><span class="pln"><br>&nbsp; pragma target MCLR &nbsp; &nbsp; &nbsp;</span><span class="typ">External</span><span class="pln"><br>&nbsp; pragma target CP &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="typ">Disabled</span><span class="pln"><br>&nbsp; pragma target CPD &nbsp; &nbsp; &nbsp; </span><span class="typ">Disabled</span><span class="pln"><br>&nbsp; pragma target BROWNOUT &nbsp;</span><span class="typ">Enabled</span><span class="pln"><br>&nbsp; pragma target IESO &nbsp; &nbsp; &nbsp;</span><span class="typ">Disabled</span><span class="pln"><br>&nbsp; pragma target FCMEN &nbsp; &nbsp; </span><span class="typ">Disabled</span></pre><p>is equivalent with: </p><pre class="prettyprint"><span class="pln">&nbsp; pragma target fuses &nbsp; </span><span class="lit">0b</span><span class="pln">_11_0011_1110_0010</span></pre><p>PICs with 16-bits core (the 18F series) have such a large variety of configuration bits that explicit specification is probably the best way to make sure all config bits are set correctly for your program. As an example see the following list for a simple blink-a-LED program with an 18F242. </p><pre class="prettyprint"><span class="pln">&nbsp;pragma &nbsp;target fuses </span><span class="lit">0</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0010_0010 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">not</span><span class="pln"> switchable</span><span class="pun">,</span><span class="pln"> HS osc</span><span class="pun">,</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> PLL<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">2</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0000_0001 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> BOR disabled</span><span class="pun">,</span><span class="pln"> PWTR disabled<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">3</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0000_0000 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> watchdog disabled<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">4</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0000_0000 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="pun">(</span><span class="pln">N</span><span class="pun">/</span><span class="pln">A</span><span class="pun">)</span><span class="pln"><br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">5</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0000_0001 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> CCP2 on RC1<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">6</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_1000_0001 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> bg debug</span><span class="pun">,</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> LVP</span><span class="pun">,</span><span class="pln"> STVREN<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">7</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0000_0000 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="pun">(</span><span class="pln">N</span><span class="pun">/</span><span class="pln">A</span><span class="pun">)</span><span class="pln"><br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">8</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_0000_1111 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> code protection<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">9</span><span class="pln"> &nbsp;</span><span class="lit">0b</span><span class="pln">_1100_0000 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> data protection<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">10</span><span class="pln"> </span><span class="lit">0b</span><span class="pln">_0000_1111 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> code write protection<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">11</span><span class="pln"> </span><span class="lit">0b</span><span class="pln">_1110_0000 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> other write protection<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">12</span><span class="pln"> </span><span class="lit">0b</span><span class="pln">_0000_1111 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> table read protection<br>&nbsp;pragma &nbsp;target fuses </span><span class="lit">13</span><span class="pln"> </span><span class="lit">0b</span><span class="pln">_0100_0000 &nbsp; &nbsp; &nbsp; </span><span class="pun">--</span><span class="pln"> </span><span class="kwd">no</span><span class="pln"> boot block write protec</span></pre><p>Notes:  </p><ul><li>All pragma target statements target must be specified after the include statement of the device file. </li><li>When a PIC has multiple config words or bytes the index value should be specified between pragma target fuses and the value, as shown in the example for the 18F242 above. </li></ul><p></p><p>The meaning of config bits can be found in in the Programming Specifications of the specific PICmicro, and frequently in the DataSheet as well. For your convenience the MicroChip document numbers are mentioned in the heading of the device include files (when found in the MPlab .dev file).  </p><hr><h2><a name="Function_Includes"></a>Function Includes<a href="#Function_Includes" class="section_anchor"></a></h2><p>(to be done) </p><hr><h2><a name="Samples"></a>Samples<a href="#Samples" class="section_anchor"></a></h2><p>The sample program that explains a library sets the default needed parameters. It also includes parameters that have a default setting in the library, so need not be declared by the user, in comments, with the default value. Example:   </p><pre class="prettyprint"><span class="kwd">const</span><span class="pln"> baudrate </span><span class="pun">=</span><span class="pln"> </span><span class="lit">2400</span><span class="pln"><br><br></span><span class="pun">--</span><span class="pln"> </span><span class="kwd">const</span><span class="pln"> nine_bit_tx &nbsp;</span><span class="pun">=</span><span class="pln"> </span><span class="kwd">false</span><span class="pln"><br></span><span class="pun">--</span><span class="pln"> </span><span class="kwd">const</span><span class="pln"> nine_bit_rx &nbsp;</span><span class="pun">=</span><span class="pln"> </span><span class="kwd">false</span><span class="pln"><br></span><span class="pun">--</span><span class="pln"> </span><span class="kwd">const</span><span class="pln"> synchronous &nbsp;</span><span class="pun">=</span><span class="pln"> </span><span class="kwd">false</span><span class="pln"><br><br><br>include serial_hardware_16</span></pre><p>Since the hardware libraries have their default values, direct messing with configuration bits in special function registers should happen after including the library.   </p><p>The <strong>aim</strong> is for the newbie to include the library with a minimum of parameters so that it works right away. </p>
+----
+
+# Library structure
+
+This document tries to help you with the use and extension of our include files.
+
+----
+
+## The overall picture
+
+```
+                    ┌─────────────┐   ┌─────────────┐
+                    │   device    │   │   common    │
+                    │  specific   ├───┤   include   │
+                    │   include   │   │             │  
+                    │<pictype>.jal│   │ chipdef.jal │
+                    └──────┬──────┘   └─────────────┘
+                           │
+           ┌───────────────┼───────────────┬─────────────
+           │               │               │
+     ┌─────┴────┐    ┌─────┴────┐    ┌─────┴────┐    ┌───
+     │ function │    │ function │    │ function │    │
+     │ include  │    │ include  │    │ include  │    │ etc
+     │ 'delay'  │    │  'adc'   │    │  'lcd'   │    │
+     └──────────┘    └──────────┘    └──────────┘    └───
+
+```
+
+This schematic shows the organization of the **JalLib** files. 
+A program should first indicate for which target chip it is meant by including the appropriate device include file (which includes itself:{{{chipdef.jal}}}).
+Depending on the functionality of the program it may also include one or more function include files. 
+
+----
+
+## Device File
+
+There is a device include file for every *supported* PICmicro.
+
+File name format: **<pictype>.jal**, more specifically **xxfyyyy.jal** in which
+  - **xx** can be **10**, **12**, **16**, or **18**
+  - **f** can be **f**, **hv**, or **lf**
+  - **yyyy** is a combination of digits and letters
+
+The device specific include files contain information for the compiler, like:
+  - cpu type (12-, 14- or 16-bits core)
+  - program size specification
+  - data (EEPROM) location and size specification
+  - config and ID memory specification
+  - general purpose register (GPR, RAM) location, range and sharing
+  - special function register (SFR) address and mirror addresses, alias names and bit names
+  - procedures and functions for shadowing of I/O ports for the baseline and midrange
+  - forced use of LATx registers for the 18F series
+  - configuration bit declarations
+
+Device include files do not initialize any register or configuration bit (fuse). This falls under the responsibility of the user program.
+Other user program responsibilities:
+  - Specification of oscillator speed, e.g. {{{pragma clockspeed 4_000_000}}}
+  - Enabling digital I/O when the chip has analog features and the port(s) are by default in analog mode. For this purpose each device include file contains a special function: {{{enable_digital_io()}}}, which contains the instructions for the specific PICmicro.
+
+### Naming conventions for Ports and Port pins
+
+For all registers of the chip a variable is declared and where appropriate also for the individual bits or groups of bits.  
+For all ports and port pins a device independent alias is defined and a similar direction, as the following examples show:
+
+For **PORTA** and **TRISA**:
+```
+  var volatile byte PORTA  at <addr>
+  var volatile bit  PIN_A0 at PORTA : 0
+  var volatile byte TRISA  at <addr>
+  var volatile byte PORT_A_DIRECTION at TRISA 
+  var volatile bit  PIN_A0_DIRECTION at TRISA : 0
+
+etc. for all other existing pins and other ports.
+```
+Smaller chips with **GPIO** and **TRISIO** registers have:
+```
+  var volatile byte GPIO   at <addr>
+  var volatile byte PORTA  at GPIO  
+
+and all the other declarations as for PORTA above, so it can be used as PORTA.
+```
+Also declared are several pseudo variables:  
+```
+  var          byte PORT_A_LOW                -- low order nibble
+  var          byte PORT_A_HIGH               -- high order nibble
+  var          byte PORT_A_LOW_DIRECTION
+  var          byte PORT_A_HIGH DIRECTION
+```
+  
+The names of subfields of registers have the register as prefix. For example the 'carry'-bit 'C' of the STATUS register is defined as:
+```
+  var volatile bit   STATUS_C 
+```
+
+Apart from these also a number of other names are declared in lower case and starting with an underscore character. These names are for use by the compiler. 
+
+
+### About Port Shadowing
+
+Port shadowing is a technique to prevent the Read-Modify-Write problem with I/O ports of baseline and midrange PICmicros. This is a problem related to its hardware design and may occur when a read of a port is immediately followed by writing to that port.
+With shadowing a RAM location is used as replacement for the port. Reading is done from the port directly. Writing is done to the shadow register and then its contents flushed to the real port. 
+With these device include files shadowing is automatic, as long as you use the following names:
+```
+  PORTx          - all bits of port x
+  PORT_x_LOW     - low order nibble of port x (bits 3..0)
+  PORT_x_HIGH    - high order nibble of port x (bits 7..4)
+  PIN_xy         - single bit 'y' of port 'x'
+```
+(in which 'x' is a port-letter and 'y' a bit- or pin-number).
+
+If you want to use other names for pins or nibbles or the whole port you can specify an alias. For example when you have a red LED connected to pin 0 of PortA, you could specify:
+```
+   var bit LED_red is pin_A0
+```
+and use {{{LED_red = on}}} or {{{LED_red = off}}} in your program.
+You should avoid direct pin and I/O port manipulation, because it will be
+overruled by the automatic shadowing mechanism. For example do not specify:
+```
+  var bit LED_red at portA : 0
+```
+With this specification a {{{LED-red = on}}} will have the desired result, but it will not update the shadow register. Any next operation which uses the shadowing mechanism will override the previous direct control operation.
+
+The shadowing is also bypassed when you initialize the alias with the  declaration. So declaring and initializing an alias as follows:
+```
+   var bit LED_red is pin_A0 = off
+```
+is bad practice!
+
+
+### Naming convention for configuration bitmasks (fuses)
+
+The configuration bits or groups of bits is such a large variety that it
+is not easy to have a naming convention which covers it all.
+The following design rules are used:
+  - For all implemented config bits a option name and tags are defined, but:
+     - duplicate option names may be generated
+     - duplicate tags may be defined for a single option
+     - some of the tags may not be acceptable for the compiler
+  - When the compiler stalls over a fuse-def line a manual correction should be applied.
+  - For the most popular config bits a 'standard' option name is defined, along  with a 'standard' tag, see the list below.
+
+Only for the oscillator specification the MPLAB information files contain
+more than 140 different indications!! Because of the synonyms this number
+could be normalized to a smaller number. The first part is the oscillator type, the optional second part indicates secondary functions.
+For example it may indicate if the OSC2 pin is CLKOUT or I/O, or if PLL is
+active for the 18F series.
+Other names may appear when the script could not decipher the description
+in the MPLab device file.
+
+Fuse_Def OSC  (oscillator)
+```
+      LP              - Low Power crystal on OSC1,OSC2
+      XT              - Crystal or Resonator on OSC1,OSC2
+      HS              - High Speed Crystal or Resonator on OSC1,OSC2
+      HS_PLL          - as HS + PLL
+      HS_USB          - as HS + USB
+      EC_CLKOUT       - External Clock (TTL) signal on OSC1, OSC2 is ClockOut
+      EC_NOCLKOUT     - External Clock (TTL) signal on OSC1, OSC2 is I/O
+      EC_PLL          - as EC + PLL active
+      EC_USB          - as EC + USB
+      RC_CLKOUT       - RC oscillator on OSC1, OSC2 is ClockOut
+      RC_NOCLKOUT     - RC oscillator on OSC1, OSC2 is I/O
+      EXTOSC_CLKOUT   - External oscillator on OSC1, ClockOut on OSC2
+      EXTOSC_NOCLKOUT - External oscillator on OSC1, OSC2 is I/O
+      INTOSC_CLKOUT   - Internal oscillator, OSC1 is I/O, ClockOut on OSC2
+      INTOSC_NOCLKOUT - Internal oscillator, OSC1 and OSC2 are I/O
+      (some other keywords may be used)
+```
+
+```
+Fuse_Def WDT  (watchdog)
+      ENABLED          - Watchdog enabled
+      DISABLED         - Watchdog disabled
+
+Fuse_Def WDTPS  (Watchdog postscaler)
+      P32768           -  1 : 32,768
+      P16384           -  1 : 16,384
+      P...             -  1 : ...
+      P2               -  1 : 2
+      P1               -  1 : 1
+
+Fuse_Def MCLR  (reset)
+      EXTERNAL         - /MCLR pin enabled
+      INTERNAL         - /MCLR pin is digital I/O
+
+Fuse_Def PWRTE  (power reset timeout)
+      ENABLED          - Power up timer enabled
+      DISABLED         - Power Up timer disabled
+
+Fuse_Def BROWNOUT  (Brown Out detect)
+      ENABLED          - BOD enabled, SBOREN disabled
+      RUNONLY          - BOD enabled in run, disabled in sleep
+      CONTROL          - SBOREN controls BOR function
+      DISABLED         - BOD and SBOREN disabled
+
+Fuse_Def VOLTAGE  (Brownout voltage)
+      V20              - 2.0 Volt
+      V27              - 2.7 Volt
+      V42              - 4.0 Volt
+      V45              - 4.5 Volt
+      ...  etc (whatever voltages are applicable)
+
+Fuse_Def LVP  (Low Voltage Programming)
+      ENABLED          - LVP on, enabled
+      DISABLED         - LVP off, disabled
+
+Fuse_Def CP  (Code Protection)
+      ENABLED          - Code protection on, enabled
+      DISABLED         - Code Protection off, disabled
+
+Fuse_Def CPD  (EEPROM Data Protection)
+      ENABLED          - Data Protection on, enabled
+      DISABLED         - Data Protection off, disabled
+```
+Notes: 
+  - In addition to the 'standard' fuse_defs above there may be others, depending  on the features of the specific PICmicro. Please read the include file to see which fuse-defs are available for your target PICmicro.
+  - The terms **Enabled** and **Disabled** may need to be specified where usually **On** and **Off** are used.
+
+The symbolic specification with {{{pragma target}}} is preferred, since it is more portable. But in stead you may specify the fuse-word(s) or -byte(s) explicitly with bit patterns. For example for the PIC16F690 the following group of statements:
+```
+  pragma target OSC       HS
+  pragma target WDT       Disabled
+  pragma target PWRTE     Enabled
+  pragma target MCLR      External
+  pragma target CP        Disabled
+  pragma target CPD       Disabled
+  pragma target BROWNOUT  Enabled
+  pragma target IESO      Disabled
+  pragma target FCMEN     Disabled
+```
+is equivalent with:
+```
+  pragma target fuses   0b_11_0011_1110_0010
+```
+
+PICs with 16-bits core (the 18F series) have such a large variety of configuration bits that explicit specification is probably the best way to make sure all config bits are set correctly for your program. As an example see the following list for a simple blink-a-LED program with an 18F242.
+```
+ pragma  target fuses 0  0b_0010_0010       -- not switchable, HS osc, no PLL
+ pragma  target fuses 2  0b_0000_0001       -- BOR disabled, PWTR disabled
+ pragma  target fuses 3  0b_0000_0000       -- watchdog disabled
+ pragma  target fuses 4  0b_0000_0000       -- (N/A)
+ pragma  target fuses 5  0b_0000_0001       -- CCP2 on RC1
+ pragma  target fuses 6  0b_1000_0001       -- no bg debug, no LVP, STVREN
+ pragma  target fuses 7  0b_0000_0000       -- (N/A)
+ pragma  target fuses 8  0b_0000_1111       -- no code protection
+ pragma  target fuses 9  0b_1100_0000       -- no data protection
+ pragma  target fuses 10 0b_0000_1111       -- no code write protection
+ pragma  target fuses 11 0b_1110_0000       -- no other write protection
+ pragma  target fuses 12 0b_0000_1111       -- no table read protection
+ pragma  target fuses 13 0b_0100_0000       -- no boot block write protec
+```
+
+Notes: 
+  - All pragma target statements target must be specified after the include statement of the device file.
+  - When a PIC has multiple config words or bytes the index value should be specified between pragma target fuses and the value, as shown in the example for the 18F242 above.
+
+The meaning of config bits can be found in in the Programming Specifications of the specific PICmicro, and frequently in the DataSheet as well. For your convenience the MicroChip document numbers are mentioned in the heading of the device include files (when found in the MPlab .dev file). 
+
+----
+
+## Function Includes
+
+(to be done)
+
+----
+
+## Samples
+
+The sample program that explains a library sets the default needed parameters. It also includes parameters that have a default setting in the library, so need not be declared by the user, in comments, with the default value. Example:
  
+
+```
+const baudrate = 2400
+
+-- const nine_bit_tx  = false
+-- const nine_bit_rx  = false
+-- const synchronous  = false
+
+
+include serial_hardware_16
+```
+
+
+Since the hardware libraries have their default values, direct messing with configuration bits in special function registers should happen after including the library.  
+
+The **aim** is for the newbie to include the library with a minimum of parameters so that it works right away.
