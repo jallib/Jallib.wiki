@@ -4,8 +4,6 @@ This project holds a set of JAL libraries, compatible with the **JALV2** compile
 JAL is a high-level language for the Microchip 8-bits PIC microcontrollers:
 Baseline, Midrange, Enhanced Midrange  and 18F series.
 
-<img src="JalPower.jpg" alt="JAL Power"><br>
-
 Lots of libraries exist, built by authors all over the world. The aim of this project is to:
  * Centralize these libraries.
  * Propose standards to write and share JAL code.
