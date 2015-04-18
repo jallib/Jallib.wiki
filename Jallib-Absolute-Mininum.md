@@ -1,5 +1,3 @@
-# everyone should know...
-
 # The Absolute Minimum Every Jallib User Absolutely Must Know
 
 ## About PIC
