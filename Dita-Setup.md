@@ -13,7 +13,7 @@ DITA depends upon Java, so you will need to have it installed on your system *be
 
 # Installing DITA
 
-To use DITA, we first need to install a toolkit. This can be downloadable from DITA Open Tookit main page: http://dita-ot.sourceforge.net/. We'll use DITA-OT version 1.5, see this [list of files](http://dita-ot.sourceforge.net/). 
+To use DITA, we first need to install a toolkit. This can be downloadable from [DITA Open Tookit main page] (http://dita-ot.sourceforge.net/). We'll use DITA-OT version 1.5, see this [list of files](http://dita-ot.sourceforge.net/). 
 
  - Download the full easy package, named `DITA-OT1.5_full_easy_install_M21_bin.zip` (or tarball `DITA-OT1.5_full_easy_install_M21_bin.tar.gz`). Note the version is **1.5**, annotated **full_easy_install** and, very important, **M21**. If not available with given link, have at `test_build` section of download section. (As of 2009-11-22, M23 version also seems to work...). Direct link: http://sourceforge.net/projects/dita-ot/files/DITA-OT%20Latest%20Test%20Build/DITA%20OT%201.5%20M21/
  - create a DITA_HOME env. variable, to tell DITA where it's installed.
