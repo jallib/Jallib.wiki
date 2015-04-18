@@ -1,11 +1,8 @@
-# pin description, PIC by PIC
+#Pin descriptions PIC by PIC
 
 
-
-Because this data is huge, it can't be displayed here in a wiki page. See CSV file:
-
-http://code.google.com/p/jallib/source/browse/trunk/tools/pin_description.csv
-
+Because this data is huge, it can't be displayed here in a wiki page. 
+See [CSV file:](http://code.google.com/p/jallib/source/browse/trunk/tools/pin_description.csv)
 
 (careful while following this link, this file has ~10000 lines...).
 
