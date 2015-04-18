@@ -1,6 +1,4 @@
-# How to use a SVN repository as library source
-
-# Using the SVN repository as library for JALV2
+# How to use a repository as library source
 
 You have checked out your repository and now you have a lot of directories in `/Users/me/jalv2/jallib`. How do you use them?
 
@@ -9,7 +7,7 @@ Like this:
 ```
 jalv2 -s `find /Users/me/jalv2/jallib  -type d | grep -v \.svn  | tr '\n' \;` prog.jal
 ```
-Where `/Users/me/jalv2/jallib` points to your repository. If your directory is different, modify this part. prog.jal is the jal program you are trying to compile. This command works in every directory. Mind the backward quotes, please. Don't mind the color: GoogleWiki turns green with envy when seeing backward quotes.
+Where `/Users/me/jalv2/jallib` points to your repository. If your directory is different, modify this part. prog.jal is the jal program you are trying to compile. This command works in every directory. Mind the backward quotes, please. Don't mind the color: Github wiki turns green with envy when seeing backward quotes.
 
 
 ## PATH
