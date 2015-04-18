@@ -4,6 +4,8 @@ This project holds a set of JAL libraries, compatible with the **JALV2** compile
 JAL is a high-level language for the Microchip 8-bits PIC microcontrollers:
 Baseline, Midrange, Enhanced Midrange  and 18F series.
 
+<img src="JalPower.jpg" alt="JAL Power"><br>
+
 Lots of libraries exist, built by authors all over the world. The aim of this project is to:
  * Centralize these libraries.
  * Propose standards to write and share JAL code.
@@ -19,8 +21,6 @@ Also have a look at **UnixCompilingFromSvnHowto** wiki. It'll help you to use th
  * have a look at our jallib discussion group, where you can get some help 
 
 The repository is organized in such a way that it is easy to find where you are looking for (libraries, sample programs, device files, etc...). For a complete description, see the **UnderstandingSvnStructure** wiki.
-
-![logo](JalPower.jpg)
 
 If you plan to contribute, if you dare to put your head over the mowing field, welcome again! Go to the jallib discussion group and request to join us. For write access to the repository you'll need **Github account**. We'll be glad to send you a membership invitation! Once registered, you should have a look at our **JallibStyleGuide**. It will explain know some basic principles, rules, etc... that everyone must obey to provide efficient, understandable code. As a member, have a look at our **SvnRepositoryHowTo**. You'll be able to access our repository as an official committer!
 
