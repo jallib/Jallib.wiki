@@ -1,7 +1,7 @@
-# understanding how the SVN repository is organized...
+#Understanding how the repository is organized...
 
 
-# Why do we have such a structure?
+#Why do we have such a structure?
 
 *"Yes, why do we have such a (complicated) structure ?"* you ask, humble visitor... The current jalv2 compiler version cannot handle include statements in sub-directories, so this is a quite legitimate question.
 
