@@ -1,8 +1,4 @@
-# structure and relation between different libraries
-
-----
-
-# Library structure
+#Structure and relation between different libraries
 
 This document tries to help you with the use and extension of our include files.
 
