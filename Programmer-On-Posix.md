@@ -1,14 +1,12 @@
-# HOWTO run your programmer under a Posix (Linux, Unix, Mac OS X) operating system.
+#HOWTO run your programmer under a Posix (Linux, Unix, Mac OS X) operating system.
 
 ## After compiling
 
-So you succesfully compiled your JAL program, using the jallib source, see 
+So you successfully compiled your JAL program, using the Jallib source, see 
 
- [Using the SVN repository as library for JALV2](http://code.google.com/p/jallib/wiki/UnixCompilingFromSvnHowto)
-
+ [Using the repository as library for JALV2](http://code.google.com/p/jallib/wiki/UnixCompilingFromSvnHowto)
 
 So you have a .hex file. Now what?
-
 
 # Programmer
 
