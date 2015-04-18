@@ -1,4 +1,4 @@
-# what have been tested with what...
+#What have been tested with what...
 
 # Description
 
@@ -14,10 +14,10 @@ For each name, you can find a link to a dedicated test page showing the whole te
 PIC are listed according to datasheet names, in alphabetical order.
 
 <table>
-  <tr><td>**Datasheet name**</td></tr>
-  <tr><td>**PIC10F220/222**</td><td>Test10F222</td></tr>
-  <tr><td>**PIC16F873/4/6/7**</td><td>Test16F877</td><td>Test16F877a</td><td>Test16F876</td></tr>
-  <tr><td>**PIC16F87/88**</td><td>Test16F88</td></tr>
+  <tr><th>Datasheet name</th></tr>
+  <tr><td>PIC10F220/222</td><td>Test10F222</td></tr>
+  <tr><td>PIC16F873/4/6/7</td><td>Test16F877</td><td>Test16F877a</td><td>Test16F876</td></tr>
+  <tr><td>PIC16F87/88</td><td>Test16F88</td></tr>
 </table>
 
 *(if you're looking for samples for a specific PIC, you should have a look at [[Jalapi Welcome|jalapi]], select a library, and search for "Related samples")*
