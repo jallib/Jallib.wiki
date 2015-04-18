@@ -1,10 +1,7 @@
-# parsing datasheets and combining jallib information to fill pinmap.py
-
-
+#Parsing datasheets
+##and combining jallib information to fill pinmap.py
 
 **Say you want to parse datasheet for a new PIC, 18F87J93.**
-
-
 
  - Need to create/update python lib from Datasheets.wiki
 
