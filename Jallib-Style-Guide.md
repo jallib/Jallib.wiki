@@ -1,7 +1,7 @@
-﻿#summary jallib style guide, a recipe to write a standard jalv2 library
-#labels Featured
+﻿#Jallib style guide
+##a recipe to write a standard jalv2 library
 
-The **jallib style guide** defines the standards used to write jalv2 code. 
+The **jallib style guide** defines the standards used to write Jalv2 code. 
 
 # Why ?
 
