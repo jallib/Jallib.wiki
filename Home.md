@@ -7,7 +7,8 @@ Jal is a high-level language for the Microchip 8-bits PIC microcontrollers
 Lots of libraries exist, built by authors all over the world. The aim of this project is to:
  * Centralize these libraries.
  * Propose standards to write and share jal code.
-<br>This avoids re-inventing the wheel and helps sharing code.
+
+This avoids re-inventing the wheel and helps sharing code.
 
 If you're looking for a specific library, welcome here! You may want to:
  * download one of our packages
