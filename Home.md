@@ -1,8 +1,8 @@
-#Welcome to jallib 
+# Welcome to **Jallib** 
 
 This project holds a set of JAL libraries, compatible with the **JALV2** compiler. 
-JAL is a high-level language for the Microchip 8-bits PIC microcontrollers:
-Baseline, Midrange, Enhanced Midrange  and 18F series.
+JAL is a high-level language for the Microchip 8-bits PIC microcontrollers of the
+Baseline, Midrange, Enhanced Midrange and 18F series.
 
 Lots of libraries exist, built by authors all over the world. The aim of this project is to:
  * Centralize these libraries.
@@ -12,8 +12,8 @@ This avoids re-inventing the wheel and helps sharing code.
 
 If you're looking for a specific library, welcome here! You may want to:
  * [Download](http://www.justanotherlanguage.org/downloads) one of our packages.
- * Browse our repository or retrieve sources. 
- * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions of JAL in general and several Jallib libraries in particular.
+ * Browse our repository and retrieve sources. 
+ * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions to JAL in general and the use of several Jallib libraries in particular.
 
 Also have a look at **UnixCompilingFromSvnHowto** wiki. It'll help you to use the whole repository.
  * jalapi is the jallib API documentation
