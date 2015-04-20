@@ -11,12 +11,13 @@ Lots of libraries exist, built by authors all over the world. The aim of this pr
 This avoids re-inventing the wheel and helps sharing code.
 
 If you're looking for a specific library, welcome here! You may want to:
- * download one of our packages
- * browse our repository or retrieve sources. 
+ * [Download](http://www.justanotherlanguage.org/downloads) one of our packages.
+ * Browse our repository or retrieve sources. 
+ * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions of JAL in general and several Jallib libraries in particular.
 
-Also have a look at **UnixCompilingFromSvnHowto** wiki. It'll help you to use the whole repository
+Also have a look at **UnixCompilingFromSvnHowto** wiki. It'll help you to use the whole repository.
  * jalapi is the jallib API documentation
- * have a look at our jallib discussion group, where you can get some help 
+ * have a look at our [jallib discussion group](https://groups.google.com/forum/#!forum/jallib), where you can get some help 
 
 The repository is organized in such a way that it is easy to find where you are looking for (libraries, sample programs, device files, etc...). For a complete description, see the **UnderstandingSvnStructure** wiki.
 
