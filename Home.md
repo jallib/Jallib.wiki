@@ -13,15 +13,27 @@ This avoids re-inventing the wheel and helps sharing code.
 If you're looking for a specific library, welcome here! You may want to:
  * [Download](http://www.justanotherlanguage.org/downloads) one of our packages.
  * Browse our repository and retrieve sources. 
- * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions to JAL in general and the use of several Jallib libraries in particular.
+ * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions to JAL
+in general and the use of several Jallib libraries in particular.
 
 Also have a look at **UnixCompilingFromSvnHowto** wiki. It'll help you to use the whole repository.
  * jalapi is the jallib API documentation
- * have a look at our [jallib discussion group](https://groups.google.com/forum/#!forum/jallib), where you can get some help 
+ * have a look at our [jallib discussion group](https://groups.google.com/forum/#!forum/jallib),
+where you can get some help 
 
-The repository is organized in such a way that it is easy to find where you are looking for (libraries, sample programs, device files, etc...). For a complete description, see the **UnderstandingSvnStructure** wiki.
+The repository is organized in such a way that it is easy to find where you are looking for
+(libraries, sample programs, device files, etc...). 
+For a complete description, see the **UnderstandingSvnStructure** wiki.
 
-If you plan to contribute, if you dare to put your head over the mowing field, welcome again! Go to the jallib discussion group and request to join us. For write access to the repository you'll need **Github account**. We'll be glad to send you a membership invitation! Once registered, you should have a look at our **JallibStyleGuide**. It will explain know some basic principles, rules, etc... that everyone must obey to provide efficient, understandable code. As a member, have a look at our **SvnRepositoryHowTo**. You'll be able to access our repository as an official committer!
+If you plan to contribute, if you dare to put your head over the mowing field, welcome again! 
+Go to the jallib discussion group and request to join us. 
+For write access to the repository you'll need **Github account**. 
+We'll be glad to send you a membership invitation! 
+Once registered, you should have a look at our **JallibStyleGuide**. 
+It will explain know some basic principles, rules, etc... 
+which everyone must obey to provide efficient, understandable code. 
+As a member, have a look at our **SvnRepositoryHowTo**. 
+You'll be able to access our repository as an official committer!
 
 Have fun !
 
