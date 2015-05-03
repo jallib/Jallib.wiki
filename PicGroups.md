@@ -127,10 +127,10 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001684E.pdf">40001684E</a></td><td>2014/03</td><td>16F570</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001709C.pdf">40001709C</a></td><td>2015/04</td><td>16F753 16HV753</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001715C.pdf">40001715C</a></td><td>2015/04</td><td>16F1704 16F1708 16LF1704 16LF1708</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001722A.pdf">40001722A</a></td><td>2013/10</td><td>16F1703 16F1707 16LF1703 16LF1707</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001722B.pdf">40001722B</a></td><td>2015/04</td><td>16F1703 16F1707 16LF1703 16LF1707</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723C.pdf">40001723C</a></td><td>2014/09</td><td>12F1571 12F1572 12LF1571 12LF1572</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001726B.pdf">40001726B</a></td><td>2014/02</td><td>16F1713 16F1716 16LF1713 16LF1716</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001729A.pdf">40001729A</a></td><td>2014/01</td><td>16F1705 16F1709 16LF1705 16LF1709</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001729B.pdf">40001729B</a></td><td>2015/05</td><td>16F1705 16F1709 16LF1705 16LF1709</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737A.pdf">40001737A</a></td><td>2014/02</td><td>12F1612 12LF1612 16F1613 16LF1613</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740A.pdf">40001740A</a></td><td>2014/02</td><td>16F1717 16F1718 16F1719 16LF1717 16LF1718 16LF1719</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001761C.pdf">40001761C</a></td><td>2015/04</td><td>16LF1554 16LF1559</td></tr>
@@ -176,9 +176,9 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001782A.pdf">40001782A</a></td><td>2015/02</td><td>16F1574 16F1575 16F1578 16F1579 16LF1574 16LF1575 16LF1578 16LF1579</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001769A.pdf">40001769A</a></td><td>2014/12</td><td>16F1614 16F1618 16LF1614 16LF1618</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001770B.pdf">40001770B</a></td><td>2015/04</td><td>16F1615 16F1619 16LF1615 16LF1619</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001722A.pdf">40001722A</a></td><td>2013/10</td><td>16F1703 16F1707 16LF1703 16LF1707</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001722B.pdf">40001722B</a></td><td>2015/04</td><td>16F1703 16F1707 16LF1703 16LF1707</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001715C.pdf">40001715C</a></td><td>2015/04</td><td>16F1704 16F1708 16LF1704 16LF1708</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001729A.pdf">40001729A</a></td><td>2014/01</td><td>16F1705 16F1709 16LF1705 16LF1709</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001729B.pdf">40001729B</a></td><td>2015/05</td><td>16F1705 16F1709 16LF1705 16LF1709</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001726B.pdf">40001726B</a></td><td>2014/02</td><td>16F1713 16F1716 16LF1713 16LF1716</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740A.pdf">40001740A</a></td><td>2014/02</td><td>16F1717 16F1718 16F1719 16LF1717 16LF1718 16LF1719</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>16F1764 16F1765 16F1768 16F1769 16LF1764 16LF1765 16LF1768 16LF1769</td></tr>
