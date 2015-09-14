@@ -13,8 +13,8 @@
 <tr><td>10LF320     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001585C.pdf">40001585C</a></td><td>2015/06</td><td>PIC10(L)F320/322 6/8-Pin Flash-Based, 8-Bit MCUs</td></tr>
 <tr><td>10LF322     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001585C.pdf">40001585C</a></td><td>2015/06</td><td>PIC10(L)F320/322 6/8-Pin Flash-Based, 8-Bit MCUs</td></tr>
 <tr><td>12F1501     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001615B.pdf">40001615B</a></td><td>2014/04</td><td>PIC12(L)F1501 8-Pin Flash, 8-Bit Microcontrollers Data Sheet</td></tr>
-<tr><td>12F1571     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723C.pdf">40001723C</a></td><td>2014/09</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
-<tr><td>12F1572     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723C.pdf">40001723C</a></td><td>2014/09</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
+<tr><td>12F1571     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>2015/08</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
+<tr><td>12F1572     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>2015/08</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
 <tr><td>12F1612     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737A.pdf">40001737A</a></td><td>2014/02</td><td>PIC12(L)F1612/16(L)F1613 8/14/16-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>12F1822     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001413E.pdf">40001413E</a></td><td>2015/04</td><td>PIC12F/LF1822/PIC16F/LF1823 8/14-Pin Flash MCUs w/ nanoWatt XLP Technology</td></tr>
 <tr><td>12F1840     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001441F.pdf">40001441F</a></td><td>2015/04</td><td>PIC12(L)F1840 8-Pin Flash MCU with XLP Technology Data Sheet</td></tr>
@@ -37,8 +37,8 @@
 <tr><td>12HV752     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001576C.pdf">40001576C</a></td><td>2013/12</td><td>PIC12F752/HV752 Data Sheet</td></tr>
 <tr><td>12LF1501    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001615B.pdf">40001615B</a></td><td>2014/04</td><td>PIC12(L)F1501 8-Pin Flash, 8-Bit Microcontrollers Data Sheet</td></tr>
 <tr><td>12LF1552    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001674E.pdf">40001674E</a></td><td>2015/02</td><td>PIC12LF1552 8-Pin Flash, 8-Bit Microcontrollers</td></tr>
-<tr><td>12LF1571    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723C.pdf">40001723C</a></td><td>2014/09</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
-<tr><td>12LF1572    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723C.pdf">40001723C</a></td><td>2014/09</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
+<tr><td>12LF1571    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>2015/08</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
+<tr><td>12LF1572    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>2015/08</td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
 <tr><td>12LF1612    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737A.pdf">40001737A</a></td><td>2014/02</td><td>PIC12(L)F1612/16(L)F1613 8/14/16-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>12LF1822    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001413E.pdf">40001413E</a></td><td>2015/04</td><td>PIC12F/LF1822/PIC16F/LF1823 8/14-Pin Flash MCUs w/ nanoWatt XLP Technology</td></tr>
 <tr><td>12LF1840    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001441F.pdf">40001441F</a></td><td>2015/04</td><td>PIC12(L)F1840 8-Pin Flash MCU with XLP Technology Data Sheet</td></tr>
@@ -83,6 +83,8 @@
 <tr><td>16F1765     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>16F1768     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>16F1769     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16F1773     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810A.pdf">40001810A</a></td><td>2015/09</td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
+<tr><td>16F1776     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810A.pdf">40001810A</a></td><td>2015/09</td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
 <tr><td>16F1782     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001579E.pdf">40001579E</a></td><td>2014/07</td><td>PIC16(L)1782/3 28-Pin 8-Bit Advanced Analog Flash MCU</td></tr>
 <tr><td>16F1783     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001579E.pdf">40001579E</a></td><td>2014/07</td><td>PIC16(L)1782/3 28-Pin 8-Bit Advanced Analog Flash MCU</td></tr>
 <tr><td>16F1784     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001637C.pdf">40001637C</a></td><td>2014/08</td><td>PIC16(L)F1784/6/7 28/40/44-Pin 8-Bit Advanced Analog Flash MCU Data Sheet</td></tr>
@@ -236,6 +238,8 @@
 <tr><td>16LF1765    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>16LF1768    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>16LF1769    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775A.pdf">40001775A</a></td><td>2015/01</td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16LF1773    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810A.pdf">40001810A</a></td><td>2015/09</td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
+<tr><td>16LF1776    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810A.pdf">40001810A</a></td><td>2015/09</td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
 <tr><td>16LF1782    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001579E.pdf">40001579E</a></td><td>2014/07</td><td>PIC16(L)1782/3 28-Pin 8-Bit Advanced Analog Flash MCU</td></tr>
 <tr><td>16LF1783    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001579E.pdf">40001579E</a></td><td>2014/07</td><td>PIC16(L)1782/3 28-Pin 8-Bit Advanced Analog Flash MCU</td></tr>
 <tr><td>16LF1784    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001637C.pdf">40001637C</a></td><td>2014/08</td><td>PIC16(L)F1784/6/7 28/40/44-Pin 8-Bit Advanced Analog Flash MCU Data Sheet</td></tr>
