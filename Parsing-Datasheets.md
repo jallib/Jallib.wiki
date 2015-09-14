@@ -1,6 +1,8 @@
 #Parsing datasheets
 ##and combining jallib information to fill pinmap.py
 
+_**Note: These days (2015) pinmap.py is created with pinmap_create.py script directly from the MPLAB-X .pic files. See devicefiles.html for details abouts its function and use.**_
+
 **Say you want to parse datasheet for a new PIC, 18F87J93.**
 
  - Need to create/update python lib from Datasheets.wiki
