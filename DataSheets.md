@@ -107,6 +107,8 @@
 <tr><td>16F18344    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001800A.pdf">40001800A</a></td><td>2015/07</td><td>PIC16(L)F18324/18344 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16F18345    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001795B.pdf">40001795B</a></td><td>2015/07</td><td>PIC16(L)F18325/18345 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16F1847     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001453E.pdf">40001453E</a></td><td>2013/08</td><td>PIC16(L)F1847 18/20/28-Pin Flash MCUs with nanoWatt XLP Technology</td></tr>
+<tr><td>16F18855    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001802B.pdf">40001802B</a></td><td>2015/10</td><td>PIC16(L)F18855/75 Full-Featured 28/40-44-Pin Microcontrollers Data Sheet</td></tr>
+<tr><td>16F18875    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001802B.pdf">40001802B</a></td><td>2015/10</td><td>PIC16(L)F18855/75 Full-Featured 28/40-44-Pin Microcontrollers Data Sheet</td></tr>
 <tr><td>16F1933     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41575C.pdf">41575C</a></td><td>2012/10</td><td>PIC16(L)1933 28-Pin Flash-Based 8-Bit CMOS MCU with LCD Driver with XLP</td></tr>
 <tr><td>16F1934     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41364E.pdf">41364E</a></td><td>2011/06</td><td>PIC16F193x/LF193x 28/40/44-Pin Flash-Based, 8-Bit CMOS MCUs</td></tr>
 <tr><td>16F1936     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41364E.pdf">41364E</a></td><td>2011/06</td><td>PIC16F193x/LF193x 28/40/44-Pin Flash-Based, 8-Bit CMOS MCUs</td></tr>
@@ -262,6 +264,8 @@
 <tr><td>16LF18344   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001800A.pdf">40001800A</a></td><td>2015/07</td><td>PIC16(L)F18324/18344 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16LF18345   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001795B.pdf">40001795B</a></td><td>2015/07</td><td>PIC16(L)F18325/18345 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16LF1847    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001453E.pdf">40001453E</a></td><td>2013/08</td><td>PIC16(L)F1847 18/20/28-Pin Flash MCUs with nanoWatt XLP Technology</td></tr>
+<tr><td>16LF18855   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001802B.pdf">40001802B</a></td><td>2015/10</td><td>PIC16(L)F18855/75 Full-Featured 28/40-44-Pin Microcontrollers Data Sheet</td></tr>
+<tr><td>16LF18875   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001802B.pdf">40001802B</a></td><td>2015/10</td><td>PIC16(L)F18855/75 Full-Featured 28/40-44-Pin Microcontrollers Data Sheet</td></tr>
 <tr><td>16LF1902    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001455D.pdf">40001455D</a></td><td>2015/04</td><td>PIC16LF1902/1903 28-Pin Flash-Based, 8-Bit CMOS MCUs w/ LCD Driver and nanoWatt</td></tr>
 <tr><td>16LF1903    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001455D.pdf">40001455D</a></td><td>2015/04</td><td>PIC16LF1902/1903 28-Pin Flash-Based, 8-Bit CMOS MCUs w/ LCD Driver and nanoWatt</td></tr>
 <tr><td>16LF1904    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001569B.pdf">40001569B</a></td><td>2014/09</td><td>PIC16LF1904/6/7 Data Sheet</td></tr>
