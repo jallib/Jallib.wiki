@@ -115,7 +115,7 @@ the required environment variables are checked or set
 (see the chapter Preparations).
 
 
-## all-in-one script
+**all-in-one script**
 
 In stead of executing these steps one-by-one 'manually'
 you may prefer to use the Python script 'all-in-one.py'.
@@ -309,7 +309,7 @@ The following new or updated files may be involved:
       devicespecific.json  -> jallib/tools
       pinmap.py            -> jallib/tools
       pinaliases.json      -> jallib/tools
-      wiki/*               -> jallib/wiki
+      wiki/*               -> jallib.wiki         (a sub-repository!)
       changed scripts      -> jallib/tools
       devicefiles.html     -> jallib/doc/html
 
@@ -323,17 +323,19 @@ version of the git utility, e.g. Git-cola or SmartGit.
 
 ## Notes
 
-- Originally some of the scripts have as first optional argument 'PROD' or 'TEST'.
-This determines the destination of the generated files. Currently the
-PROD option is disabled to prevent accidentally updating (a local copy of) Jallib.
+- Originally some of the scripts had as first optional argument 'PROD' or 'TEST'.
+This determines the destination of the generated files.
+Currently the PROD option is disabled to prevent accidentally updating
+(a local copy of) Jallib.
 - The files datasheets.list and devicespecific.json are maintained by manual editing!
 Visit the site of Microchip regularly to see if new Datasheets or Programming
 Specifications have been published.
 - When a datasheet number changes from 5 to 8 digits don't forget to update
 not only datasheet.list but also the instances in devicespecific.json
 and possibly the ircf-dictionary in the blink-a-led script too.
-- Check regularly the site of Microchip for new versions of MPLABX.
-With most new versions of MPLABX or with new PICs, the pic2jal.py script will have
+- Check regularly the site of Microchip for new updatews of datasheets or
+for new versions of MPLABX.
+With most new versions of MPLABX the pic2jal.py script will have
 to be adapted to handle new PICs, sometimes also for changed features.
 - For more user-related details read the full documentation: devicefiles.html.
 

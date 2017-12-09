@@ -1,6 +1,6 @@
 #PICname - Programming Specifications cross reference
 
-## (Fri Nov 17 10:34:52 2017)
+## (Sat Dec  9 10:16:58 2017)
 
 <table>
 <tr><th>PIC type</th><th>Number</th><th>Datasheet Title</th></tr>
@@ -125,6 +125,14 @@
 <tr><td>16F18344    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001738D.pdf">40001738D</a></td><td>PIC16(L)F183XX Memory Programming</td></tr>
 <tr><td>16F18345    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001738D.pdf">40001738D</a></td><td>PIC16(L)F183XX Memory Programming</td></tr>
 <tr><td>16F18346    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001738D.pdf">40001738D</a></td><td>PIC16(L)F183XX Memory Programming</td></tr>
+<tr><td>16F18424    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18425    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18426    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18444    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18445    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18446    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18455    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16F18456    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
 <tr><td>16F1847     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41439A.pdf">41439A</a></td><td>PIC16F/LF1847/PIC12F/LF1840 Memory Programming</td></tr>
 <tr><td>16F18854    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001753B.pdf">40001753B</a></td><td>PIC16(L)F188XX Memory Programming</td></tr>
 <tr><td>16F18855    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001753B.pdf">40001753B</a></td><td>PIC16(L)F188XX Memory Programming</td></tr>
@@ -316,6 +324,14 @@
 <tr><td>16LF18344   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001738D.pdf">40001738D</a></td><td>PIC16(L)F183XX Memory Programming</td></tr>
 <tr><td>16LF18345   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001738D.pdf">40001738D</a></td><td>PIC16(L)F183XX Memory Programming</td></tr>
 <tr><td>16LF18346   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001738D.pdf">40001738D</a></td><td>PIC16(L)F183XX Memory Programming</td></tr>
+<tr><td>16LF18424   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18425   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18426   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18444   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18445   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18446   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18455   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
+<tr><td>16LF18456   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001970A.pdf">40001970A</a></td><td>PIC16(L)F184XX Memory Programming</td></tr>
 <tr><td>16LF1847    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41439A.pdf">41439A</a></td><td>PIC16F/LF1847/PIC12F/LF1840 Memory Programming</td></tr>
 <tr><td>16LF18854   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001753B.pdf">40001753B</a></td><td>PIC16(L)F188XX Memory Programming</td></tr>
 <tr><td>16LF18855   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001753B.pdf">40001753B</a></td><td>PIC16(L)F188XX Memory Programming</td></tr>
