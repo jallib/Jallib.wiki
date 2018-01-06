@@ -1,6 +1,6 @@
 #PICs sharing the same Datasheet
 
-## (Sat Dec  9 10:16:58 2017)
+## (Sat Dec 23 21:17:25 2017)
 
 ##Sorted on DataSheet number
 ###(see below for a list sorted on PIC type)
@@ -164,8 +164,9 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001873C.pdf">40001873C</a></td><td>16F19195 16F19196 16F19197 16LF19195 16LF19196 16LF19197</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001889A.pdf">40001889A</a></td><td>16F15324 16F15344 16LF15324 16LF15344</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001897A.pdf">40001897A</a></td><td>16F15313 16F15323 16LF15313 16LF15323</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001919A.pdf">40001919A</a></td><td>18F26K42 18F27K42 18F45K42 18F46K42 18F47K42 18F55K42 18F56K42 18F57K42 18LF26K42 18LF27K42 18LF45K42 18LF46K42 18LF47K42 18LF55K42 18LF56K42 18LF57K42</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001919B.pdf">40001919B</a></td><td>18F26K42 18F27K42 18F45K42 18F46K42 18F47K42 18F55K42 18F56K42 18F57K42 18LF26K42 18LF27K42 18LF45K42 18LF46K42 18LF47K42 18LF55K42 18LF56K42 18LF57K42</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001923A.pdf">40001923A</a></td><td>16F19155 16F19156 16F19175 16F19176 16F19185 16F19186 16LF19155 16LF19156 16LF19175 16LF19176 16LF19185 16LF19186</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001985A.pdf">40001985A</a></td><td>16F18426 16F18446 16LF18426 16LF18446</td></tr>
 </table>
 
 #PICs sharing the same Datasheet
@@ -228,6 +229,7 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001800C.pdf">40001800C</a></td><td>16F18324 16F18344 16LF18324 16LF18344</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001795E.pdf">40001795E</a></td><td>16F18325 16F18345 16LF18325 16LF18345</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001839B.pdf">40001839B</a></td><td>16F18326 16F18346 16LF18326 16LF18346</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001985A.pdf">40001985A</a></td><td>16F18426 16F18446 16LF18426 16LF18446</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001453F.pdf">40001453F</a></td><td>16F1847 16LF1847</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001826B.pdf">40001826B</a></td><td>16F18854 16LF18854</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001802D.pdf">40001802D</a></td><td>16F18855 16F18875 16LF18855 16LF18875</td></tr>
@@ -308,7 +310,7 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009974C.pdf">30009974C</a></td><td>18F26J13 18F27J13 18F46J13 18F47J13 18LF26J13 18LF27J13 18LF46J13 18LF47J13</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009964C.pdf">30009964C</a></td><td>18F26J53 18F27J53 18F46J53 18F47J53 18LF26J53 18LF27J53 18LF46J53 18LF47J53</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001816E.pdf">40001816E</a></td><td>18F26K40 18F45K40 18F46K40 18LF26K40 18LF45K40 18LF46K40</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001919A.pdf">40001919A</a></td><td>18F26K42 18F27K42 18F45K42 18F46K42 18F47K42 18F55K42 18F56K42 18F57K42 18LF26K42 18LF27K42 18LF45K42 18LF46K42 18LF47K42 18LF55K42 18LF56K42 18LF57K42</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001919B.pdf">40001919B</a></td><td>18F26K42 18F27K42 18F45K42 18F46K42 18F47K42 18F55K42 18F56K42 18F57K42 18LF26K42 18LF27K42 18LF45K42 18LF46K42 18LF47K42 18LF55K42 18LF56K42 18LF57K42</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001844D.pdf">40001844D</a></td><td>18F27K40 18F47K40 18LF27K40 18LF47K40</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39635C.pdf">39635C</a></td><td>18F6310 18F6410 18F8310 18F8410</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39629C.pdf">39629C</a></td><td>18F6390 18F6490 18F8390 18F8490</td></tr>
