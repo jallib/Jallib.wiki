@@ -1,7 +1,4 @@
 #PICs sharing the same Programming Specifications
-
-## (Sat Dec 23 21:17:25 2017)
-
 ##Sorted on DataSheet number
 ###(see below for a list sorted on PIC type)
 

@@ -1,7 +1,5 @@
 #PICname - DataSheet cross reference
 
-## (Sat Dec 23 21:17:25 2017)
-
 <table>
 <tr><th>PIC type</th><th>Number</th><th>Datasheet Title</th></tr>
 <tr><td>10F200      </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001239F.pdf">40001239F</a></td><td>PIC10F200/202/204/206 6-Pin, 8-Bit Flash Microcontrollers Data Sheet</td></tr>
@@ -94,10 +92,10 @@
 <tr><td>16F1717     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>PIC16(L)F1717/8/9 Cost Effective 8-Bit Intelligent Analog Flash MCU Data Sheet</td></tr>
 <tr><td>16F1718     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>PIC16(L)F1717/8/9 Cost Effective 8-Bit Intelligent Analog Flash MCU Data Sheet</td></tr>
 <tr><td>16F1719     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>PIC16(L)F1717/8/9 Cost Effective 8-Bit Intelligent Analog Flash MCU Data Sheet</td></tr>
-<tr><td>16F1764     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
-<tr><td>16F1765     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
-<tr><td>16F1768     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
-<tr><td>16F1769     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16F1764     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16F1765     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16F1768     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16F1769     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>16F1773     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810B.pdf">40001810B</a></td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
 <tr><td>16F1776     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810B.pdf">40001810B</a></td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
 <tr><td>16F1777     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001819B.pdf">40001819B</a></td><td>PIC16(L)F1777/8/9 28/40/44-Pin, 8-Bit Flash Microcontroller Data Sheet</td></tr>
@@ -126,7 +124,11 @@
 <tr><td>16F18344    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001800C.pdf">40001800C</a></td><td>PIC16(L)F18324/18344 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16F18345    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001795E.pdf">40001795E</a></td><td>PIC16(L)F18325/18345 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16F18346    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001839B.pdf">40001839B</a></td><td>PIC16(L)F18326/18346 Full-Featured, Low Pin Count MCUs with XLP</td></tr>
+<tr><td>16F18424    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002000A.pdf">40002000A</a></td><td>PIC16(L)F18424/44 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
+<tr><td>16F18425    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002002A.pdf">40002002A</a></td><td>PIC16(L)F18425/45 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
 <tr><td>16F18426    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001985A.pdf">40001985A</a></td><td>PIC16(L)F18426/46 14/20-Pin Full-Featured, Low Pin Count MCU with XLP</td></tr>
+<tr><td>16F18444    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002000A.pdf">40002000A</a></td><td>PIC16(L)F18424/44 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
+<tr><td>16F18445    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002002A.pdf">40002002A</a></td><td>PIC16(L)F18425/45 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
 <tr><td>16F18446    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001985A.pdf">40001985A</a></td><td>PIC16(L)F18426/46 14/20-Pin Full-Featured, Low Pin Count MCU with XLP</td></tr>
 <tr><td>16F1847     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001453F.pdf">40001453F</a></td><td>PIC16(L)F1847 18/20/28-Pin Flash MCUs with nanoWatt XLP Technology</td></tr>
 <tr><td>16F18854    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001826B.pdf">40001826B</a></td><td>PIC16(L)F18854 Data Sheet</td></tr>
@@ -287,10 +289,10 @@
 <tr><td>16LF1717    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>PIC16(L)F1717/8/9 Cost Effective 8-Bit Intelligent Analog Flash MCU Data Sheet</td></tr>
 <tr><td>16LF1718    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>PIC16(L)F1717/8/9 Cost Effective 8-Bit Intelligent Analog Flash MCU Data Sheet</td></tr>
 <tr><td>16LF1719    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>PIC16(L)F1717/8/9 Cost Effective 8-Bit Intelligent Analog Flash MCU Data Sheet</td></tr>
-<tr><td>16LF1764    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
-<tr><td>16LF1765    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
-<tr><td>16LF1768    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
-<tr><td>16LF1769    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775C.pdf">40001775C</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16LF1764    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16LF1765    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16LF1768    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>16LF1769    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001775D.pdf">40001775D</a></td><td>PIC16(L)F1764/5/8/9 14/20-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>16LF1773    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810B.pdf">40001810B</a></td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
 <tr><td>16LF1776    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001810B.pdf">40001810B</a></td><td>PIC16(L)F1773/6 Data Sheet</td></tr>
 <tr><td>16LF1777    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001819B.pdf">40001819B</a></td><td>PIC16(L)F1777/8/9 28/40/44-Pin, 8-Bit Flash Microcontroller Data Sheet</td></tr>
@@ -319,7 +321,11 @@
 <tr><td>16LF18344   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001800C.pdf">40001800C</a></td><td>PIC16(L)F18324/18344 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16LF18345   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001795E.pdf">40001795E</a></td><td>PIC16(L)F18325/18345 Full-Featured, Low Pin Count MCUs with XLP Data Sheet</td></tr>
 <tr><td>16LF18346   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001839B.pdf">40001839B</a></td><td>PIC16(L)F18326/18346 Full-Featured, Low Pin Count MCUs with XLP</td></tr>
+<tr><td>16LF18424   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002000A.pdf">40002000A</a></td><td>PIC16(L)F18424/44 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
+<tr><td>16LF18425   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002002A.pdf">40002002A</a></td><td>PIC16(L)F18425/45 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
 <tr><td>16LF18426   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001985A.pdf">40001985A</a></td><td>PIC16(L)F18426/46 14/20-Pin Full-Featured, Low Pin Count MCU with XLP</td></tr>
+<tr><td>16LF18444   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002000A.pdf">40002000A</a></td><td>PIC16(L)F18424/44 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
+<tr><td>16LF18445   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40002002A.pdf">40002002A</a></td><td>PIC16(L)F18425/45 14/20-Pin Full-Featured Low Pin Count MCU with XLP Data Sheet</td></tr>
 <tr><td>16LF18446   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001985A.pdf">40001985A</a></td><td>PIC16(L)F18426/46 14/20-Pin Full-Featured, Low Pin Count MCU with XLP</td></tr>
 <tr><td>16LF1847    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001453F.pdf">40001453F</a></td><td>PIC16(L)F1847 18/20/28-Pin Flash MCUs with nanoWatt XLP Technology</td></tr>
 <tr><td>16LF18854   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001826B.pdf">40001826B</a></td><td>PIC16(L)F18854 Data Sheet</td></tr>
@@ -416,6 +422,7 @@
 <tr><td>18F25K42    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001869B.pdf">40001869B</a></td><td>PIC18(L)F24/25K42 28-Pin, Low-Power High-Performance MCUs with XLP Technology</td></tr>
 <tr><td>18F25K50    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30000684B.pdf">30000684B</a></td><td>PIC18(L)F2X/45K50 Data Sheet</td></tr>
 <tr><td>18F25K80    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009977G.pdf">30009977G</a></td><td>PIC18F66K80 Family Data Sheet</td></tr>
+<tr><td>18F25K83    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf">40001943A</a></td><td>PIC18(L)F25/26K83 28-Pin, Low-Power, High-Performance Microcontrollers with CAN Technology</td></tr>
 <tr><td>18F2610     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39636D.pdf">39636D</a></td><td>PIC18F2X1X/4X1X Data Sheet</td></tr>
 <tr><td>18F2620     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39626E.pdf">39626E</a></td><td>PIC18F2525/2620/4525/4620 Data Sheet</td></tr>
 <tr><td>18F2680     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39625C.pdf">39625C</a></td><td>PIC18F2585/4585/2680/4680 Data Sheet</td></tr>
@@ -430,6 +437,7 @@
 <tr><td>18F26K40    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001816E.pdf">40001816E</a></td><td>PIC18(L)F26/45/46K40 28/40/44-Pin, Low-Power High-Performance MCU with XLP</td></tr>
 <tr><td>18F26K42    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001919B.pdf">40001919B</a></td><td>PIC18(L)F26/27/45/46/47/55/56/57K42 Data Sheet</td></tr>
 <tr><td>18F26K80    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009977G.pdf">30009977G</a></td><td>PIC18F66K80 Family Data Sheet</td></tr>
+<tr><td>18F26K83    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf">40001943A</a></td><td>PIC18(L)F25/26K83 28-Pin, Low-Power, High-Performance Microcontrollers with CAN Technology</td></tr>
 <tr><td>18F27J13    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009974C.pdf">30009974C</a></td><td>PIC18F47J13 Family Data Sheet</td></tr>
 <tr><td>18F27J53    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009964C.pdf">30009964C</a></td><td>PIC18F47J53 Family Data Sheet</td></tr>
 <tr><td>18F27K40    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001844D.pdf">40001844D</a></td><td>PIC18(L)F27/47K40 28/40/44-Pin, Low-Power High-Performance MCU with XLP</td></tr>
@@ -641,6 +649,7 @@
 <tr><td>18LF25K42   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001869B.pdf">40001869B</a></td><td>PIC18(L)F24/25K42 28-Pin, Low-Power High-Performance MCUs with XLP Technology</td></tr>
 <tr><td>18LF25K50   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30000684B.pdf">30000684B</a></td><td>PIC18(L)F2X/45K50 Data Sheet</td></tr>
 <tr><td>18LF25K80   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009977G.pdf">30009977G</a></td><td>PIC18F66K80 Family Data Sheet</td></tr>
+<tr><td>18LF25K83   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf">40001943A</a></td><td>PIC18(L)F25/26K83 28-Pin, Low-Power, High-Performance Microcontrollers with CAN Technology</td></tr>
 <tr><td>18LF26J11   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39932D.pdf">39932D</a></td><td>PIC18F46J11 Family Data Sheet</td></tr>
 <tr><td>18LF26J13   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009974C.pdf">30009974C</a></td><td>PIC18F47J13 Family Data Sheet</td></tr>
 <tr><td>18LF26J50   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/39931D.pdf">39931D</a></td><td>PIC18F46J50 Family Data Sheet</td></tr>
@@ -649,6 +658,7 @@
 <tr><td>18LF26K40   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001816E.pdf">40001816E</a></td><td>PIC18(L)F26/45/46K40 28/40/44-Pin, Low-Power High-Performance MCU with XLP</td></tr>
 <tr><td>18LF26K42   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001919B.pdf">40001919B</a></td><td>PIC18(L)F26/27/45/46/47/55/56/57K42 Data Sheet</td></tr>
 <tr><td>18LF26K80   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009977G.pdf">30009977G</a></td><td>PIC18F66K80 Family Data Sheet</td></tr>
+<tr><td>18LF26K83   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf">40001943A</a></td><td>PIC18(L)F25/26K83 28-Pin, Low-Power, High-Performance Microcontrollers with CAN Technology</td></tr>
 <tr><td>18LF27J13   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009974C.pdf">30009974C</a></td><td>PIC18F47J13 Family Data Sheet</td></tr>
 <tr><td>18LF27J53   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/30009964C.pdf">30009964C</a></td><td>PIC18F47J53 Family Data Sheet</td></tr>
 <tr><td>18LF27K40   </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001844D.pdf">40001844D</a></td><td>PIC18(L)F27/47K40 28/40/44-Pin, Low-Power High-Performance MCU with XLP</td></tr>
