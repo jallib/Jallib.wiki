@@ -1,5 +1,7 @@
 #PICname - DataSheet cross reference
 
+## (Sun Mar 11 10:20:24 2018)
+
 <table>
 <tr><th>PIC type</th><th>Number</th><th>Datasheet Title</th></tr>
 <tr><td>10F200      </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001239F.pdf">40001239F</a></td><td>PIC10F200/202/204/206 6-Pin, 8-Bit Flash Microcontrollers Data Sheet</td></tr>
@@ -16,6 +18,7 @@
 <tr><td>12F1571     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
 <tr><td>12F1572     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
 <tr><td>12F1612     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>PIC12(L)F1612/16(L)F1613 8/14/16-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>12F1613     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>PIC12(L)F1612/16(L)F1613 8/14/16-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>12F1822     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001413E.pdf">40001413E</a></td><td>PIC12F/LF1822/PIC16F/LF1823 8/14-Pin Flash MCUs w/ nanoWatt XLP Technology</td></tr>
 <tr><td>12F1840     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001441F.pdf">40001441F</a></td><td>PIC12(L)F1840 8-Pin Flash MCU with XLP Technology Data Sheet</td></tr>
 <tr><td>12F508      </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41236E.pdf">41236E</a></td><td>PIC12F508/509/16F505 8/14-Pin, 8-Bit Flash Microcontrollers</td></tr>
@@ -40,6 +43,7 @@
 <tr><td>12LF1571    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
 <tr><td>12LF1572    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>PIC12(L)F1571/1572 Data Sheet</td></tr>
 <tr><td>12LF1612    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>PIC12(L)F1612/16(L)F1613 8/14/16-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
+<tr><td>12LF1613    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>PIC12(L)F1612/16(L)F1613 8/14/16-Pin, 8-Bit Flash MCU Data Sheet</td></tr>
 <tr><td>12LF1822    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001413E.pdf">40001413E</a></td><td>PIC12F/LF1822/PIC16F/LF1823 8/14-Pin Flash MCUs w/ nanoWatt XLP Technology</td></tr>
 <tr><td>12LF1840    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001441F.pdf">40001441F</a></td><td>PIC12(L)F1840 8-Pin Flash MCU with XLP Technology Data Sheet</td></tr>
 <tr><td>12LF1840T39A</td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001636B.pdf">40001636B</a></td><td>PIC12LF1840T39A 8-Bit Flash MCU with XLP Technology</td></tr>

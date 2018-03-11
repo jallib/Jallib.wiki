@@ -1,5 +1,7 @@
 #PICname - Programming Specifications cross reference
 
+## (Sun Mar 11 10:20:24 2018)
+
 <table>
 <tr><th>PIC type</th><th>Number</th><th>Datasheet Title</th></tr>
 <tr><td>10F200      </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41228F.pdf">41228F</a></td><td>PIC10F200/202/204/206 Memory Programming Specification</td></tr>
@@ -16,6 +18,7 @@
 <tr><td>12F1571     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001713A.pdf">40001713A</a></td><td>PIC12(L)F1571/2 Memory Programming</td></tr>
 <tr><td>12F1572     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001713A.pdf">40001713A</a></td><td>PIC12(L)F1571/2 Memory Programming</td></tr>
 <tr><td>12F1612     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001720C.pdf">40001720C</a></td><td>PIC12(L)F1612/16(L)F1613 Memory Programming</td></tr>
+<tr><td>12F1613     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001720C.pdf">40001720C</a></td><td>PIC12(L)F1612/16(L)F1613 Memory Programming</td></tr>
 <tr><td>12F1822     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41390D.pdf">41390D</a></td><td>PIC16F/LF182X/PIC12F/LF182X Memory Programming Specification</td></tr>
 <tr><td>12F1840     </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41439A.pdf">41439A</a></td><td>PIC16F/LF1847/PIC12F/LF1840 Memory Programming</td></tr>
 <tr><td>12F508      </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41227E.pdf">41227E</a></td><td>PIC12F508/509 Memory Programming</td></tr>
@@ -39,6 +42,7 @@
 <tr><td>12LF1571    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001713A.pdf">40001713A</a></td><td>PIC12(L)F1571/2 Memory Programming</td></tr>
 <tr><td>12LF1572    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001713A.pdf">40001713A</a></td><td>PIC12(L)F1571/2 Memory Programming</td></tr>
 <tr><td>12LF1612    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001720C.pdf">40001720C</a></td><td>PIC12(L)F1612/16(L)F1613 Memory Programming</td></tr>
+<tr><td>12LF1613    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001720C.pdf">40001720C</a></td><td>PIC12(L)F1612/16(L)F1613 Memory Programming</td></tr>
 <tr><td>12LF1822    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41390D.pdf">41390D</a></td><td>PIC16F/LF182X/PIC12F/LF182X Memory Programming Specification</td></tr>
 <tr><td>12LF1840    </td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41439A.pdf">41439A</a></td><td>PIC16F/LF1847/PIC12F/LF1840 Memory Programming</td></tr>
 <tr><td>12LF1840T39A</td><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41595B.pdf">41595B</a></td><td>PIC12LF1840T48A Programming Spec.</td></tr>

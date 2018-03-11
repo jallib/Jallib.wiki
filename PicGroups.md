@@ -1,4 +1,7 @@
 #PICs sharing the same Datasheet
+
+## (Sun Mar 11 10:20:24 2018)
+
 ##Sorted on DataSheet number
 ###(see below for a list sorted on PIC type)
 
@@ -131,7 +134,7 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>12F1571 12F1572 12LF1571 12LF1572</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001726C.pdf">40001726C</a></td><td>16F1713 16F1716 16LF1713 16LF1716</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001729C.pdf">40001729C</a></td><td>16F1705 16F1709 16LF1705 16LF1709</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>12F1612 12LF1612 16F1613 16LF1613</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>12F1612 12F1613 12LF1612 12LF1613 16F1613 16LF1613</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001740B.pdf">40001740B</a></td><td>16F1717 16F1718 16F1719 16LF1717 16LF1718 16LF1719</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001761E.pdf">40001761E</a></td><td>16LF1554 16LF1559</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001769C.pdf">40001769C</a></td><td>16F1614 16F1618 16LF1614 16LF1618</td></tr>
@@ -179,7 +182,7 @@
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001585D.pdf">40001585D</a></td><td>10F320 10F322 10LF320 10LF322</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001615C.pdf">40001615C</a></td><td>12F1501 12LF1501</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001723D.pdf">40001723D</a></td><td>12F1571 12F1572 12LF1571 12LF1572</td></tr>
-<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>12F1612 12LF1612 16F1613 16LF1613</td></tr>
+<tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001737C.pdf">40001737C</a></td><td>12F1612 12F1613 12LF1612 12LF1613 16F1613 16LF1613</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001413E.pdf">40001413E</a></td><td>12F1822 12LF1822 16F1823 16LF1823</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/40001441F.pdf">40001441F</a></td><td>12F1840 12LF1840</td></tr>
 <tr><td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/41236E.pdf">41236E</a></td><td>12F508 12F509 16F505</td></tr>
