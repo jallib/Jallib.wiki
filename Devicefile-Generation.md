@@ -205,18 +205,6 @@ Some additional scripts related to but not needed for the generation
 of device files are provided for convenience with development and
 maintenance of the pic2jal script in particular.
 
-**python3 createdswikis.py**
-
-    Generate new Datasheet en Programming Specifications wikis:
-
-      - Datasheet.md
-      - PicGroups.md
-      - ProgrammingSpecifications.md
-      - PicPgmGroups.md
-
-    Requires the files datasheet.list and devicespecific.json.
-    The wikis are stored in the 'wiki' directory of your [PIC2JAL] directory.
-
 **python3 wgetds.py**
 
     Download a selection of datasheets from Microchip, or obtain size
