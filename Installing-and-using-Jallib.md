@@ -3,7 +3,7 @@
 This page describes how to install jallib on your computer and how to use it to get a program running on a PIC12F675. For this you need the following:
 
 * Installation of Jallib on your computer
-* A breadboard with a PIC12F675, 1 LED and 1 resistor of 2.2 kOhm
+* A breadboard with a PIC12F675, 1 LED, 1 resistor of 2.2 kOhm and 1 resistor of 33 kOhm
 * A datasheet of this pic. Download it from the [PIC Datasheet for 12F675](https://www.microchip.com/wwwproducts/en/PIC12F675)
 * A +5V Volt power supply
 * A programmer. For this introduction we use the [Microchip PicKit3](https://www.microchip.com/Developmenttools/ProductDetails/PG164130)
@@ -32,7 +32,12 @@ Assuming the 32-bit Windows version and having unzipped your Jallib zipfile unde
 The -s option is for the compiler to know where it can find devices files and - if needed - libraries. The compiler will generate various output files. For programming your PIC you need the so called Intel hexfile '12f657_blink_intosc.hex'.
 
 # Running the JAL program on your PIC
-When using a breadboard, connect the +5 Volt to pin 1 of your PIC, the ground to pin 8 and the led to pin 7.
+When using a breadboard, make the following connections to your PIC:
+* Power Supply +5V to pin 1 
+* Power Supply ground to pin 8 
+* Resistor 33 kOhm to pin 4 and the other end of the resistor the +5V
+* Resistor 2.2 kOhm to pin 7 and the other end of the resistor to the Anode of the LED. Connect the Cathode of the LED to ground
+
 In order to program your PIC you need to install the downloaded MPLABX version. Note that you do not need to install the complete MPLABX IDE but only the programing software called MPLABX IPE. After installation perform the following steps:
 * Connect the programmer to the breadboard. See the manual of the PicKit3 on how to connect it.
 * Power up the breadboard using your +5V Power Supply
