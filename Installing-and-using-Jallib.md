@@ -12,5 +12,26 @@ For this installation no install program is used so that it works both for Winow
 
 # Creating and compiling a JAL program
 We use an existing sample program from the jallib installation, a blink-a-led program. A JAL program can be created with any plan text editor. A special JAL editor for Windows is provided in the package called 'jaledit' which can also be used for that purpose. For a JAL program to learn you need at least the following files:
+* A device file containing all registers of your PIC. The name of the device file is the same as the type of your PIC. This device file also includes some other files which are needed by the compiler.
+* Your JAL program. For this introduction we use a blink-a-led program. Let's assume we have a PIC12F675. Copy the led blink sample called '12f657_blink_intosc.jal' from 'Jallib\sample'. Use your editor to open this file and have a look. What you will see is the following:
+* Some introduction text in comments
+* Include of a device file
+* Some information for the compiler (pragmas)
+* A call to a function that sets all pins of the PIC to digital_io instead of analogue
+* Some pin definitons for the LED connected to the PIC
+* A main program that lets the LED blink
+
+Compile this program using the jalv2 compiler. Depending on the platform you need to use a different name:
+* For Windows use jalv2 for a 32-bit OS or jalv2_64 for a 64 bit OS
+* For Linux use jalv2-i686 for a 32 bit OS or jalv2-x86-64 for a 64 bit OS
+
+Assuming the 32-bit Windows version and having unzipped your jallig zipfile under C:\Jallib, compile your program as follows: c:\Jallib\compiler\jalv2 12f657_blink_intosc.jal -s "c:\Jallib\lib". The last part is for the compiler to know where it can find devices files and - if needed - libraries.
+
+The compiler will generate various output files. For programming your PIC you need the so called Intel hexfile '12f657_blink_intosc.hex'.
+
+ 
+
+
+
 
 
