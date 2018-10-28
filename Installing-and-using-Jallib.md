@@ -39,7 +39,9 @@ In order to program you PIC you need to install the downloaded MPLABX version. N
 * If connection is succefull load the Intel Hex file '12f657_blink_intosc.hex' into the programmer
 * Press 'Program'. This will program your PIC and will start the execution of it.
 
-If all went OK you should see your LED blinking. If so, great job! You made your first steps and are now able to create your own projects. The following documentation is usefull for this purpose, all to be found in the compiler directory:
+If all went OK you should see your LED blinking. If so, great job! You made your first steps and are now able to create your own PIC projects. 
+
+The following documentation is usefull for this purpose, all to be found in the compiler directory:
 * jalv2: Description of the JAL programming language
 * jalv2opt: Description of compiler options, e.g. usable for code optimzation
 * jalv2pragma: Description of compiler directives needed for the compiler, the pragmas.
