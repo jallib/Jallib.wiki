@@ -16,6 +16,8 @@ If you're looking for a specific library, welcome here! You may want to:
  * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions to JAL
 in general and the use of several Jallib libraries in particular.
 
+For a quick start on how to install Jallib and compile a jal program have a look at [Installing and using Jallib](https://github.com/jallib/jallib/wiki/Installing-and-using-Jallib).
+
 Also have a look at **UnixCompilingFromSvnHowto** wiki. It'll help you to use the whole repository.
  * jalapi is the jallib API documentation
  * have a look at our [jallib discussion group](https://groups.google.com/forum/#!forum/jallib),
