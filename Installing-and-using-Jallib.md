@@ -1,12 +1,13 @@
 # Introduction
 
-This page describes how to install jallib on your computer and how to use it to get a program working running on your PIC. For this you need the following:
+This page describes how to install jallib on your computer and how to use it to get a program working running on a PIC12F675. For this you need the following:
 
 * Installation of jallib on your computer
-* A breadboard with a PIC, 1 LED and 1 resistor of 1.2 kOhm
+* A breadboard with a PIC12F675, 1 LED and 1 resistor of 2.2 kOhm
+* A datasheet of your pic. Download this from the [PIC Datasheet for 12F675](https://www.microchip.com/wwwproducts/en/PIC12F675)
 * A 5 Volt power supply
-* A programmer
-
+* A programmer. For this introduction we use the [Microchip PicKit3](https://www.microchip.com/Developmenttools/ProductDetails/PG164130)
+* Software for programming you PIC. This can best be done using [MPLABX](https://www.microchip.com/mplab/mplab-x-ide) from Microchip.
 # Installing jallib on your computer
 For this installation no install program is used so that it works both for Winows and Linux machines. Start with downloading the latest stable jalling release from the [Just Another JAL Website](http://justanotherlanguage.org/downloads) and unzip the zip-file. The location to unzip is not important.
 
@@ -25,9 +26,12 @@ Compile this program using the jalv2 compiler. Depending on the platform you nee
 * For Windows use jalv2 for a 32-bit OS or jalv2_64 for a 64 bit OS
 * For Linux use jalv2-i686 for a 32 bit OS or jalv2-x86-64 for a 64 bit OS
 
-Assuming the 32-bit Windows version and having unzipped your jallig zipfile under C:\Jallib, compile your program as follows: c:\Jallib\compiler\jalv2 12f657_blink_intosc.jal -s "c:\Jallib\lib". The last part is for the compiler to know where it can find devices files and - if needed - libraries.
+Assuming the 32-bit Windows version and having unzipped your jallig zipfile under C:\Jallib, compile your program as follows: 
+* c:\Jallib\compiler\jalv2 12f657_blink_intosc.jal -s "c:\Jallib\lib". 
+The last part is for the compiler to know where it can find devices files and - if needed - libraries. The compiler will generate various output files. For programming your PIC you need the so called Intel hexfile '12f657_blink_intosc.hex'.
+# Running the program on your PIC
+When using a breadboard, connect the +5 Volt to pin 1, the ground to pin 8 and the led to pin 7.
 
-The compiler will generate various output files. For programming your PIC you need the so called Intel hexfile '12f657_blink_intosc.hex'.
 
  
 
