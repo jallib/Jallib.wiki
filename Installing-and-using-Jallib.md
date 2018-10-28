@@ -11,7 +11,7 @@ This page describes how to install jallib on your computer and how to use it to 
 # Installing jallib on your computer
 For this installation no install program is used so that it works both for Winows and Linux machines. Start with downloading the latest stable jalling release from the [Just Another JAL Website](http://justanotherlanguage.org/downloads) and unzip the zip-file. The location to unzip is not important.
 
-# Creating and compiling a JAL program
+# Compiling the JAL sample program
 We use an existing sample program from the jallib installation, a blink-a-led program. A JAL program can be created with any plan text editor. A special JAL editor for Windows is provided in the package called 'jaledit' which can also be used for that purpose. For a JAL program to learn you need at least the following files:
 * A device file containing all registers of your PIC. The name of the device file is the same as the type of your PIC. This device file also includes some other files which are needed by the compiler.
 * Your JAL program. For this introduction we use a blink-a-led program. Let's assume we have a PIC12F675. Copy the led blink sample called '12f657_blink_intosc.jal' from 'Jallib\sample'. Use your editor to open this file and have a look. What you will see is the following:
@@ -31,6 +31,20 @@ Assuming the 32-bit Windows version and having unzipped your jallig zipfile unde
 The last part is for the compiler to know where it can find devices files and - if needed - libraries. The compiler will generate various output files. For programming your PIC you need the so called Intel hexfile '12f657_blink_intosc.hex'.
 # Running the program on your PIC
 When using a breadboard, connect the +5 Volt to pin 1, the ground to pin 8 and the led to pin 7.
+In order to program you PIC you need to install the downloaded MPLABX version. Note that you do not need to install the complete MPLABX IDE but only the programing software called MPLABX IPE. After installation perform the following steps:
+* Connect the programmer to the breadboard. See the manual of the PicKit3 how to connect it.
+* Power up the board
+* Start the MPLABX IPE programming software
+* Select the PIC12F657 PIC and press 'Connect'. The programmer will now verify if the correct PIC is connected
+* If connection is succefull load the Intel Hex file '12f657_blink_intosc.hex' into the programmer
+* Press 'Program'. This will program your PIC and will start the execution of it.
+
+If all went OK you should see your LED blinking. If so, great job! You made your first steps and are now able to create your own projects. The following documentation is usefull for this purpose, all to be found in the compiler directory:
+* jalv2: Description of the JAL programming language
+* jalv2opt: Description of compiler options, e.g. usable for code optimzation
+* jalv2pragma: Description of compiler directives needed for the compiler, the pragmas.
+
+
 
 
  
