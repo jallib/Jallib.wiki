@@ -14,7 +14,7 @@ For this installation no install program is used so that it works both for Winow
 # Compiling a JAL sample program
 We use an existing sample program from the jallib installation, a blink-a-led program. A JAL program can be created with any plain text editor. A special JAL editor for Windows is provided in the package called 'jaledit' which can also be used for that purpose. For a JAL program to learn you need at least the following files:
 * A device file containing all registers of your PIC. The name of the device file is the same as the type of your PIC. This device file also includes some other files which are needed by the compiler.
-* Your JAL program. For this introduction we use a blink-a-led program. Let's assume we have a PIC12F675. Copy the led blink sample called '12f657_blink_intosc.jal' from 'Jallib\sample'. Use your editor to open this file and have a look. What you will see is the following:
+* Your JAL program. For this introduction we use a blink-a-led program for a PIC12F675. Copy the led blink sample called '12f657_blink_intosc.jal' from 'Jallib\sample'. Use your editor to open this file and have a look. What you will see is the following:
 * Some introduction text in comments
 * Include of a device file
 * Some information for the compiler (pragmas)
