@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how to install jallib on your computer and how to use it to get a program working running on a PIC12F675. For this you need the following:
+This page describes how to install jallib on your computer and how to use it to get a program running on a PIC12F675. For this you need the following:
 
 * Installation of jallib on your computer
 * A breadboard with a PIC12F675, 1 LED and 1 resistor of 2.2 kOhm
