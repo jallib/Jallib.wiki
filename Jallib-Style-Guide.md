@@ -1,7 +1,7 @@
 ﻿#Jallib style guide
 ##a recipe to write a standard jalv2 library
 
-The **jallib style guide** defines the standards used to write Jalv2 code. 
+The **jallib style guide** defines the standards used to write Jalv2 code.
 
 # Why ?
 
@@ -15,19 +15,19 @@ Finally, more than a howto write code, this guide is here to help you not forget
 # Headers in library
 
 Every jal files published on this repository must have the following headers (comments), as the very beginning of the file:
- 
+
 ```
 -- Title: [very small description if needed](title,)
 -- Author: [name](author's), Copyright (c) YEAR..YEAR, all rights reserved.
 -- Adapted-by: [name, comma seperated](adapters')
 -- Compiler: [which version of compiler is needed. Ex: >=2.4g, =2.3, ???](specify)
 -- Revision: $Revision$
--- 
--- This file is part of jallib (http://jallib.googlecode.com)
+--
+-- This file is part of jallib (https://github.com/jallib/jallib)
 -- Released under the BSD license (http://www.opensource.org/licenses/bsd-license.php)
 --
 -- Sources: [ if relevant, specify what sources of informations you use: website, article, specifications, appnotes, etc... ]
--- 
+--
 -- Description: [what is the functional purpose of this lib](describe)
 --
 -- Notes: [here information not related to functional description](put)
@@ -59,10 +59,10 @@ JSG header Example:
 -- Adapted-by: Sebastien Lelong, Someone Else
 -- Compiler: >=2.4g
 -- Revision: $Revision$
--- 
--- This file is part of jallib (http://jallib.googlecode.com)
+--
+-- This file is part of jallib (https://github.com/jallib/jallib)
 -- Released under the BSD license (http://www.opensource.org/licenses/bsd-license.php)
--- 
+--
 -- Description: Routines for sending and receiving through the PIC-usart,
 -- both RS232 and SPI are supported (for SPI see spi_hardware.jal)
 -- Baudrate can simply be set through a human constant,
@@ -72,9 +72,9 @@ JSG header Example:
 -- --
 -- SPI routines are setup for more SPI-devices,
 -- in which case CS should be controled outside this unit.
--- 
+--
 -- Sources: excellent article on USART: http://www.google.fr/search?q=usart
--- 
+--
 -- Notes: an incredible note
 --
 ```
@@ -89,7 +89,7 @@ bash$ python jallib.py validate my_file.jal
 
 File: my_file.jal
 6 errors found
-        ERROR: Cannot find references to jallib (should have: '^-- This file is part of jallib\\s+\\(http://jallib.googlecode.com\\)')
+        ERROR: Cannot find references to jallib (should have: '^-- This file is part of jallib\\s+\\(https://github.com/jallib/jallib\\)')
         ERROR: Cannot find references to license (should have: '^-- Released under the BSD license\\s+\\(http://www.opensource.org/licenses/bsd-license.php\\)')
         ERROR: Cannot find field Title (searched for '^-- Title:\s**(.**)')
         ERROR: Cannot find field Author (searched for '^-- Author:\s**(.**)')
@@ -136,7 +136,7 @@ Now, how do you know which to follow ? Ask, we'll discuss...
 Note:
 following the same principle, naming const/var/procdecure/function in a PIC-specific libraries (peripherals) can include the *function* and/or the *implementation*. This depends whether you want to have more than one function within a same PIC.
 
-Ex: There are two implementations of i2c and serial: hardware and software. Having both i2c implementation within a same PIC is not useful, since i2c is adressable. Thus, all const/var/... are prefixed by `i2c_<whatever>.jal`. On the contrary, it can be useful to have two serial implementation within a same PIC (eg. one talking a PIC, another talking to a external device). Thus, serial libs' const/var/... are prefixed by `serial_hw_<whatever>.jal` or `serial_sw_<whatever>.jal`. 
+Ex: There are two implementations of i2c and serial: hardware and software. Having both i2c implementation within a same PIC is not useful, since i2c is adressable. Thus, all const/var/... are prefixed by `i2c_<whatever>.jal`. On the contrary, it can be useful to have two serial implementation within a same PIC (eg. one talking a PIC, another talking to a external device). Thus, serial libs' const/var/... are prefixed by `serial_hw_<whatever>.jal` or `serial_sw_<whatever>.jal`.
 
 
 ### Pin names
@@ -180,7 +180,7 @@ Ex: how to use your library (doing amazing things with the GP2D02 IR ranger)
   alias ranger_pin_in          is pin_A0
   alias ranger_pin_out         is pin_A1
 ```
-and make sure the pins work as required: 
+and make sure the pins work as required:
 ```
   -- specify the direction of the pins
   -- Since directions won't change during execution, this is
@@ -191,7 +191,7 @@ and make sure the pins work as required:
 and now include the library:
 ```
   -- now include the library which uses ranger_pin_in and ranger_pin_out
-  include gp2d02            -- ranger library 
+  include gp2d02            -- ranger library
 ```
 
 *Exception*: if your library uses a special PIC feature, it may use the name defined in the device files / datasheet. Not so much an exception, as you'll use the pin name given the context (feature, peripheral)
@@ -213,7 +213,7 @@ So, **a library must never call its own init procedures, the user will**. And th
 
 ## Write examples
 
-**Write examples** to show the world how to use your great library. Without it, people may (will) not use your library, because it's too complicated and time-consuming reading code to actually discover what it does. Also remember writing examples can help *you* to design a usable, simple and clear API. 
+**Write examples** to show the world how to use your great library. Without it, people may (will) not use your library, because it's too complicated and time-consuming reading code to actually discover what it does. Also remember writing examples can help *you* to design a usable, simple and clear API.
 
 
 ## Assembler
@@ -224,7 +224,7 @@ Avoid the use of inline Assembler. If you cannot do without it use **standard as
 ```
 btfsc STATUS_Z
 ```
-   
+
 **Bad**
 ```
 skpnz
@@ -232,7 +232,7 @@ skpnz
 
 ## Warnings are errors...
 
-Don't be tempted to ignore warnings. **Consider warnings as errors**, until you've completely understand why there should be a warning (or not). Warnings can mask more relevant warnings and errors, so track them and try to avoid them. **A library should compile without any warnings... if possible**. 
+Don't be tempted to ignore warnings. **Consider warnings as errors**, until you've completely understand why there should be a warning (or not). Warnings can mask more relevant warnings and errors, so track them and try to avoid them. **A library should compile without any warnings... if possible**.
 
 
 # Code Layout
@@ -362,7 +362,7 @@ to users saying "you shouldn't use me, I'm for internal use only". Play carefull
 ## Comment your code
 
 It helps readers understand what's going on.
-The comment should describe **why** your code does its thing, not what is does. That should be obvious from the code itself. 
+The comment should describe **why** your code does its thing, not what is does. That should be obvious from the code itself.
 
 
 # External data
