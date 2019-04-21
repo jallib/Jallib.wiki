@@ -15,7 +15,7 @@ We, the jallib team, decided on such a structure because:-
 
 Now let's dive into this! 
 
-*Note: what is described here starts from the SVN /trunk.*
+*Note: what is described here starts from the GitHub/Jallib. *
 
 
 Here's a simple map, to better understand where we are in the overall structure during this trip.
