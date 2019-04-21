@@ -1,7 +1,5 @@
 #  P I C 2 J A L   Jallib device file generation
 
-### 2017-11-21 - Rob Hamerling
-
 ---
 
 Brief instructions for the generation of Jallib device files,
@@ -103,13 +101,6 @@ Note: Where 'python3' is specified as command you may need to use 'python'!
     Needs the device files of step 5, the script 'jallib.py'
     and the compiler.
 
-7 **python3 pps_groups.py**
-
-    Create a new PPS_GROUP table to replace the existing table in
-    the 'PPS groups' section of the documentation file devicefiles.html.
-    The update must be done 'manually' (e.g. with a text editor).
-    Needs the device files of (step 5).
-
 The scripts above all invoke the script 'pic2jal_environment.py' in which
 the required environment variables are checked or set
 (see the chapter Preparations).
@@ -149,7 +140,6 @@ will contain the following (for example with MPLABX version 4.05):
         pic2jal.log                # log of the pic2jal script
         pinaliases.json            # pin aliases for device files
         pinmap.py                  # pins and their aliases ('raw')
-        pps_groups.html            # PPS_GROUPS table for devicefiles.html
 
 When one or more of the additional scripts (see below) have been
 executed then more directories or files may appear.
@@ -318,9 +308,6 @@ Currently the PROD option is disabled to prevent accidentally updating
 - The files datasheets.list and devicespecific.json are maintained by manual editing!
 Visit the site of Microchip regularly to see if new Datasheets or Programming
 Specifications have been published.
-- When a datasheet number changes from 5 to 8 digits don't forget to update
-not only datasheet.list but also the instances in devicespecific.json
-and possibly the ircf-dictionary in the blink-a-led script too.
 - Check regularly the site of Microchip for new updatews of datasheets or
 for new versions of MPLABX.
 With most new versions of MPLABX the pic2jal.py script will have
