@@ -4,54 +4,14 @@ This page describes how to install, configure and use the "jallib" wrapper scrip
 
 # What is the "jallib" wrapper script ?
 
-"jallib" script can handle common tasks when working with the SVN repository. Tasks include compiling, validating, indent code, generating doc, etc... Whether you're a user or a developper, you may want to have a look at it !
+"jallib" script can handle common tasks when working with the GitHub repository. Tasks include compiling, validating, indent code, generating doc, etc... Whether you're a user or a developper, you may want to have a look at it !
 
 
 # Installing "jallib"
 
-The script itself is a python script. It uses several dependencies. You have two options: either you can use the binary executable, or you can install all dependencies.
+The script itself is a python script. It uses several dependencies. 
 
-## All-in-one binary
-
-There's currently a windows binary, which embed all these dependencies, including python itself ! If you're able to use this binary (ie. you're under windows, or you have `wine` installed for linux users), this is the fastest way to have "jallib" working. Unfortunately, there's currently only a windows binary.
-
-To make sure it's working for you:
-
-```
-cd tools
-jallib.exe
-jallib.exe help
-```
-
-should inform you about about how to get help.
-
-Under linux, if you can't install dependencies, you may want to try it using `wine`
-
-```
-cd tools
-wine jallib.exe
-wine jallib.exe help
-```
-
-
-## Installing dependencies
-
-The binary distribution drawback is it's slower than using the script the straight way, that is, with all dependencies installed. This is because when you run the binary, it has to uncompress all the content before running it.
-
-So, whether you want it faster or can't use the binary, you have to install dependencies. Don't worry, it's not that complicated...
-
-First, install python 2.5 (it may run with python 2.6):
-
- - http://www.python.org/download/releases/2.5.2/
-   - for linux & others, use your package distrib, or install using sources
-   - windows installation is straightforward
-
-
-Some actions (like `jalapi`) require Cheetah library, a templating engine. If you need them, install Cheetah 2.0.1:
-
- - http://sourceforge.net/project/showfiles.php?group_id=28961&package_id=20864
- - installation is standard: unpack, and run `python setup.py install` (note, under windows, if python is not in your %PATH%, this should look like `c:\python25\python setup.py install`)
-
+First, install python 3.5 from https://www.python.org/downloads/
 
 # Configuring "jallib"
 
