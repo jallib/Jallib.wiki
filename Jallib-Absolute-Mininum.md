@@ -1,4 +1,4 @@
-# The Absolute Minimum Every Jallib User Absolutely Must Know
+# The Absolute Minimum Every Jallib User Must Know
 
 ## About PIC
 
