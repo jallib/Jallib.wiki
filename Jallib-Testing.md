@@ -3,11 +3,11 @@
 # Introduction
 
 There have been lots of messages on testing of jallib (or QA in general).
-A very important part of QA is the buildbot that compiles all samples when there has been an update to svn. This will assure we only release compilable code.
+A very important part of QA is the buildbot that compiles all samples when there has been an update to GitHub. This will assure we only release compilable code.
 
 # testfiles and boardfiles
 
-In the svn under test, you will find a directory board.
+In the GitHub under test, you will find a directory board.
 This directory contains files that define an specific board setup: processor type & setup and which pins can be used for which purpose. In general, these files don't generate any code.
 If you have a board with an other pin-out (which is likely), feel free to add your specific setup.
 
@@ -44,7 +44,7 @@ This will create a sample of the combinations of each boardfile with each sample
 
 # testconsole
 
-As you may have seen, I (Joep) created a file called serial_testconsole.jal.
+As you may have seen, a file called serial_testconsole.jal was created.
 It provides an framework to run different unit tests on a target
 system. The tests are triggered via the serial port.
 
