@@ -16,9 +16,9 @@ If you're looking for a specific library, welcome here! You may want to:
  * Browse the [Jal users site](http://www.justanotherlanguage.org) for introductions to JAL
 in general and the use of several Jallib libraries in particular.
 
-For a quick start on how to install Jallib, compile and run a jal program on your PIC have a look at [Installing and using Jallib](https://github.com/jallib/jallib/wiki/Installing-and-using-Jallib).
+For a quick start on how to install Jallib, compile and run a jal program on your PIC have a look at [Installing And Using Jallib](https://github.com/jallib/jallib/wiki/Installing-and-using-Jallib).
 
-Also have a look at **Unix Compiling From GitHub Howto** wiki. It'll help you to use the whole repository.
+Also have a look at [Unix Compiling From GitHub Howto](https://github.com/jallib/jallib/wiki/Unix-Compiling-From-GitHub-Howto) wiki. It'll help you to use the whole repository.
  * jalapi is the jallib API documentation
  * have a look at our [jallib discussion group](https://groups.google.com/forum/#!forum/jallib),
 where you can get some help on jallib development or
@@ -26,13 +26,13 @@ where you can get some help on jallib development or
 
 The repository is organized in such a way that it is easy to find where you are looking for
 (libraries, sample programs, device files, etc...). 
-For a complete description, see the **Understanding The GitHub Structure** wiki.
+For a complete description, see the [Understanding The GitHub Structure](https://github.com/jallib/jallib/wiki/Understanding-GitHub-Structure) wiki.
 
 If you plan to contribute, if you dare to put your head over the mowing field, welcome again! 
 Go to the jallib discussion group and request to join us. 
 For write access to the repository you'll need **Github account**. 
 We'll be glad to send you a membership invitation! 
-Once registered, you should have a look at our **JallibStyleGuide**. 
+Once registered, you should have a look at our [JallibStyleGuide](https://github.com/jallib/jallib/wiki/Jallib-Style-Guide). 
 It will explain know some basic principles, rules, etc... 
 which everyone must obey to provide efficient, understandable code. 
 You'll be able to access our repository as an official committer!
