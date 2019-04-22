@@ -38,18 +38,7 @@ Every jal files published on this repository must have the following headers (co
 
 The **author** is the original author's name. The library may have been modified and adapted by **adapters**. The **compiler** helps readers to know which compiler version is needed to use this file (no space between operator and version: >=2.4g). **revision** field is automatically set by SVN and stores the current revision of the file (useful when file is leaving SVN). **sources**, **description** and **notes** fields must be followed by an empty line (just `--`) to declare the end of the field content. As a consequence, those fields cannot have empty lines within them.
 
-Note: Revision field is optional. It may be set as previously shown with "-- Revision: $Revision$". Committers can then tell SVN to update this field automatically so it is shown as "-- Revision: $Revision: 2760 $".
-
-Revision updates can be automatically done using auto-props features. The following page shows how to do this, both for command line clients and TortoiseSVN: http://www.mediawiki.org/wiki/Subversion/auto-props. Note it works only when adding or importing files ("svn add", "svn import"), not when committing existing files. Short version: put the following lines in your SVN configuration file (or uncomment as needed):
-
-```
- enable-auto-props = yes
- **.jal = svn:eol-style=native;svn:keywords Revision
-```
-
-```
-svn ps svn:keywords Revision thefile.jal
-```
+Note: Revision field is optional and no longer in use. 
 
 JSG header Example:
 
