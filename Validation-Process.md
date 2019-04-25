@@ -1,7 +1,7 @@
 #How files are included in a release, and how to go about generating a new release.
 
 
-The purpose of this document is to describe how files are included into a release. The whole SVN repository contains many libraries and samples, some are tested, some aren't, so here's the way we decide how a library or a sample goes to a release package.
+The purpose of this document is to describe how files are included into a release. The whole repository contains many libraries and samples, some are tested, some aren't, so here's the way we decide how a library or a sample goes to a release package.
 
 Also, we describe how to generate a new release, and how to announce it to the 'world'.
 
@@ -10,7 +10,7 @@ Also, we describe how to generate a new release, and how to announce it to the '
 
 All jal files must follow these rules:
 
- 1. **it must pass the JSG validator**
+ 1. **it must pass the "jallib.py validate sample.jal"**
  1. **it must compile against the jallib repository, without any warnings (and errors...)**
  1. **if the file is a library, there must be at least one sample, available for at least one target chip**
 
@@ -19,7 +19,7 @@ All jal files must follow these rules:
 
  1. each committer is responsible enough to know when the time has come for his library or sample to be included in a release.
  1. This means when there's a lot of debates on jallib's group, if people still disagree or have strong suggestions (about API, performances, implementation), then the file should **not** be included.
- 1. If everybody agree, and if the committer feels he has enough tested it, then he adds the file' path into the **TORELEASE** file (sorted, please keep order).
+ 1. If everybody agrees, and if the committer feels he has enough tested it, then he adds the file' path into the **TORELEASE** file (sorted, please keep order).
  1. when a file is added to **TORELEASE** file, it may be necessary (usually it is) to update **CHANGELOG** to add a very brief description of what's been added. This is very important to track changes over the version, and contemplate progress :)
 
 **Note**: this process of filling **TORELEASE** file is a continuous process. This means TORELEASE must be populated as soon as the library or sample is ready, not waiting the last minute before the release. Why ? As soon as it's populated, it's not forgotten, it's available on weekly builds "bee" packages, since it's done, other members may want to give a look and review, etc...
