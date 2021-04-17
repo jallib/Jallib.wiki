@@ -32,3 +32,34 @@ The compiler can be activated by:
 The compiler output appears at the bottom of the screen in a terminal window. 
 
 If a compiler error occurs you can jump to that error in the Editor by pressing ctrl-click
+
+# JAL VS Code extension features
+
+## Features that work well
+* Syntax Highlighting
+* Fast opening and saving of files irrespective of the size.
+* Linux and Windows support
+* Code folding
+* Auto completion ( More work needs to be done to have functions/procedures included from include files)
+* Code Snippets ( Only very few are added, but not very difficult to add)
+* Compiling to Hex file
+* Ctrl-Click to go to error line ( It doesn't go automatically)
+* Searching/Replacing any word within files and across folder
+* Direct Github Push/Pull/Diff other commands
+* Side by side View and file comparison
+* Theme selection/switching
+* Folder/explorer view
+
+## Some of the main features not in the extension
+* Code Explorer for include files,procedures,functions,variables,constants,aliases
+* Opening include files with Ctrl-Enter
+* Auto Backup with time stamp/compilation
+* Backup project as zip file
+* Go to error line after compilation 
+* Running programmer on successful build 
+* Serial Terminal
+* Compile/Program buttons/keys
+* Detecting PIC name from code and passing it as variable to Programmer executable
+* Set file as Active JAL file and compile that irrespective of file you are editing
+
+
