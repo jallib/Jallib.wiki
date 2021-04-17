@@ -14,6 +14,8 @@ If you immediately want to dive into a more detailed description of how to use J
 * The [jallib starters guide](http://www.justanotherlanguage.org/sites/default/files/jallib_files/jallib%20starters%20guide_v101.pdf) or
 * The more detailed [jallib tutorial book](http://www.justanotherlanguage.org/sites/default/files/jallib_files/Tutorial_Book_0.4.pdf)
 
+In order to make JAL programming easier, it is recommend to use Visual Studio Code as JAL editor together with the [JAL VS Code extension](https://github.com/jallib/jallib/wiki/Installing-the-JAL-Visual-Studio-Code-extension).
+
 # Installing jallib on your computer
 For this installation no install program is used so that it works both for Winows and Linux machines. Start with downloading the latest stable Jallib release from the [Just Another JAL Website](http://justanotherlanguage.org/downloads) and unzip the zip-file. The location to unzip is not important.
 
