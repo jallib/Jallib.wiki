@@ -10,10 +10,16 @@ This page describes how to install jallib on your computer and how to use it to 
 * A programmer. For this introduction we use the [Microchip PicKit3](https://www.microchip.com/Developmenttools/ProductDetails/PG164130)
 * Software for programming you PIC. This can best be done using [MPLABX](https://www.microchip.com/mplab/mplab-x-ide) that can be downloaded from Microchip.
 
+## JAL documentation
 If you immediately want to dive into a more detailed description of how to use JAL have a look at the following tutorials:
 * The [jallib starters guide](http://www.justanotherlanguage.org/sites/default/files/jallib_files/jallib%20starters%20guide_v101.pdf) or
 * The more detailed [jallib tutorial book](http://www.justanotherlanguage.org/sites/default/files/jallib_files/Tutorial_Book_0.4.pdf)
 
+You may also try these books for getting started with JAL:
+* [Microcontrollers programmeren](https://www.elektor.nl/microcontrollers-programmeren). Currently only available in Dutch
+* [PIC Microcontrollers](https://www.elektor.nl/pic-microcontrollers-nl). Available in Dutch, English. This book is based on JAL but uses some customized libraries. 
+
+## JAL Editor
 In order to make JAL programming easier, it is recommend to use Visual Studio Code as JAL editor together with the [JAL VS Code extension](https://github.com/jallib/jallib/wiki/Installing-the-JAL-Visual-Studio-Code-extension).
 
 # Installing jallib on your computer
